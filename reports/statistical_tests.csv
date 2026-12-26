@@ -1,0 +1,7 @@
+Test,Comparison,Statistic,p_value,Effect size,Effect label
+Chi-square,"Contract type vs churn (n=980, Unknown excluded)",χ²(2) = 47.67,4.46164744874411e-11,Cramér's V = 0.221,Small
+Chi-square,Internet service vs churn (n=1000),χ²(2) = 37.36,7.707975628828325e-09,Cramér's V = 0.193,Small
+Welch t-test,MonthlyCharges: churned vs retained,t = 3.74,0.00019212521729574736,Cohen's d = 0.237,Small
+Mann-Whitney U,Tenure: churned vs retained,U = 96241,1.5403083489570736e-08,Rank-biserial = -0.209,Small
+Chi-square,Senior citizen vs churn,χ²(1) = 6.07,0.013720531162384407,Cramér's V = 0.078,Negligible
+Spearman correlation,Total services (0-6) vs churn,ρ = 0.069,0.0301445054046078,—,Negligible

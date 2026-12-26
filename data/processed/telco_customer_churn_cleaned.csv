@@ -1,0 +1,1001 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn,Churn_binary
+7500-000,Male,0,Yes,No,20,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,63.51,1098.5,Yes,1
+7499-001,Female,0,Yes,No,39,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,69.92,2623.65,No,0
+7498-002,Female,1,No,Yes,34,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,One year,Yes,Mailed check,68.09,2226.25,Yes,1
+7497-003,Female,0,Yes,No,4,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,84.65,169.4,Yes,1
+7496-004,Male,0,Yes,No,3,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),24.42,0.0,No,0
+7495-005,Male,0,No,No,7,Yes,No,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Electronic check,39.16,502.09,No,0
+7494-006,Male,0,Yes,No,10,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Mailed check,72.46,918.71,Yes,1
+7493-007,Female,1,No,Yes,12,Yes,Yes,DSL,Yes,No,No,No,No,No,One year,Yes,Electronic check,59.94,464.68,No,0
+7492-008,Female,0,Yes,No,27,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,41.32,1142.99,No,0
+7491-009,Female,0,No,Yes,1,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,58.89,58.89,Yes,1
+7490-010,Male,0,Yes,No,1,Yes,No,DSL,No,Yes,No,No,No,No,Two year,Yes,Electronic check,45.64,0.0,No,0
+7489-011,Female,1,Yes,Yes,11,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,65.85,655.35,No,0
+7488-012,Female,1,No,No,28,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,70.37,1884.84,No,0
+7487-013,Male,0,Yes,No,5,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic),68.63,743.76,No,0
+7486-014,Male,0,No,No,24,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,55.04,1232.99,Yes,1
+7485-015,Male,1,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,0.0,Yes,1
+7484-016,Male,0,Yes,No,52,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),48.83,2386.77,No,0
+7483-017,Female,0,No,No,54,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),54.6,3157.09,No,0
+7482-018,Male,1,Yes,Yes,8,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),45.13,30.63,Yes,1
+7481-019,Male,0,No,No,6,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),85.61,361.13,Yes,1
+7480-020,Female,0,No,Yes,12,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Mailed check,75.21,1191.89,No,0
+7479-021,Male,0,No,No,6,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),76.09,505.34,Yes,1
+7478-022,Male,1,No,No,26,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,506.38,No,0
+7477-023,Male,1,Yes,No,41,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,87.51,4014.31,Yes,1
+7476-024,Male,1,Yes,Yes,26,No,No phone service,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Credit card (automatic),27.7,769.4,No,0
+7475-025,Female,0,Yes,No,41,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,82.51,3241.31,Yes,1
+7474-026,Male,1,No,No,12,Yes,No,DSL,No,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),69.01,771.76,No,0
+7473-027,Female,1,No,No,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.0,0.0,Yes,1
+7472-028,Female,0,Yes,No,32,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,50.0,2622.18,No,0
+7471-029,Male,0,No,No,10,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),54.05,655.45,No,0
+7470-030,Female,0,Yes,Yes,26,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,70.94,2069.23,Yes,1
+7469-031,Male,0,No,No,7,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,No,Electronic check,60.09,663.25,Yes,1
+7468-032,Male,0,Yes,No,2,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Two year,Yes,Credit card (automatic),117.8,152.76,No,0
+7467-033,Female,0,No,Yes,72,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check,90.17,6303.04,Yes,1
+7466-034,Female,0,No,Yes,4,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),80.52,311.73,No,0
+7465-035,Female,0,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Mailed check,56.31,3879.62,No,0
+7464-036,Male,0,Yes,No,72,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,57.15,4148.07,No,0
+7463-037,Male,0,Yes,No,37,No,No phone service,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),57.8,2365.14,Yes,1
+7462-038,Female,0,Yes,Yes,25,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),82.33,2024.66,No,0
+7461-039,Male,0,Yes,No,20,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,72.11,1472.14,Yes,1
+7460-040,Male,0,No,Yes,48,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,53.13,2531.58,No,0
+7459-041,Male,0,No,No,8,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),56.22,610.28,No,0
+7458-042,Male,0,No,Yes,15,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,57.26,725.32,Yes,1
+7457-043,Female,0,Yes,No,23,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),57.27,877.88,Yes,1
+7456-044,Male,1,No,No,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,216.0,No,0
+7455-045,Female,0,No,No,13,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),55.41,917.93,No,0
+7454-046,Male,0,Yes,No,9,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),81.26,820.59,Yes,1
+7453-047,Female,0,No,No,19,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,54.2,901.83,Yes,1
+7452-048,Female,1,No,No,45,Yes,No,DSL,No,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),49.14,1984.15,Yes,1
+7451-049,Male,0,Yes,Yes,5,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),73.05,464.15,Yes,1
+7450-050,Female,1,Yes,Yes,65,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),30.46,2008.05,No,0
+7449-051,Female,0,No,No,28,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,53.39,1469.82,No,0
+7448-052,Female,1,Yes,Yes,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),23.91,1344.8,No,0
+7447-053,Female,0,No,Yes,19,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,One year,No,Bank transfer (automatic),89.76,1516.14,No,0
+7446-054,Female,1,No,No,36,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),78.6,3184.78,Yes,1
+7445-055,Female,0,No,No,1,Yes,No,DSL,Yes,No,No,Yes,No,No,Two year,No,Bank transfer (automatic),55.87,62.22,No,0
+7444-056,Male,0,Yes,No,40,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,79.6,2816.73,No,0
+7443-057,Male,0,Yes,Yes,1,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Credit card (automatic),61.79,25.95,No,0
+7442-058,Male,0,No,Yes,52,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,31.3,1819.71,Yes,1
+7441-059,Male,0,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.0,1222.99,No,0
+7440-060,Male,1,Yes,Yes,8,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.0,0.0,No,0
+7439-061,Male,1,No,Yes,5,No,No phone service,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Electronic check,85.07,392.46,Yes,1
+7438-062,Female,0,No,No,34,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,47.42,1440.87,No,0
+7437-063,Male,0,Yes,No,7,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,76.02,630.52,No,0
+7436-064,Male,0,Yes,No,48,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Two year,Yes,Electronic check,49.72,2541.2,No,0
+7435-065,Female,0,No,Yes,2,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Two year,No,Bank transfer (automatic),55.06,0.0,No,0
+7434-066,Male,0,Yes,Yes,3,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check,60.24,39.57,No,0
+7433-067,Female,0,Yes,No,72,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,73.02,5408.44,No,0
+7432-068,Male,0,Yes,Yes,26,No,No phone service,DSL,No,Yes,No,No,No,No,Two year,Yes,Electronic check,86.66,2081.26,No,0
+7431-069,Female,0,Yes,No,45,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Unknown,No,Electronic check,45.63,1836.82,No,0
+7430-070,Female,0,No,No,9,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,76.6,453.68,Yes,1
+7429-071,Male,0,No,No,27,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),75.29,2103.14,No,0
+7428-072,Male,0,Yes,No,21,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),60.08,1323.61,No,0
+7427-073,Female,0,No,Yes,22,Yes,No,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),66.99,1336.94,No,0
+7426-074,Female,1,No,No,27,No,No phone service,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),78.49,2120.14,Yes,1
+7425-075,Female,0,No,No,20,Yes,Yes,DSL,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,55.54,1416.18,No,0
+7424-076,Female,0,Yes,No,13,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Electronic check,73.99,767.12,Yes,1
+7423-077,Male,0,Yes,Yes,7,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,61.05,36.97,Yes,1
+7422-078,Male,0,No,Yes,35,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),57.61,2107.48,No,0
+7421-079,Male,1,No,No,6,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Electronic check,81.39,466.27,Yes,1
+7420-080,Female,0,Yes,No,28,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),51.64,1303.94,No,0
+7419-081,Female,0,Yes,No,6,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,Yes,Electronic check,68.8,543.21,No,0
+7418-082,Male,0,Yes,Yes,23,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check,74.2,1874.38,No,0
+7417-083,Male,1,No,No,32,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),73.98,1925.68,Yes,1
+7416-084,Male,1,No,No,5,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),48.56,112.28,Yes,1
+7415-085,Male,0,No,No,1,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,74.29,537.8,No,0
+7414-086,Female,0,Yes,No,3,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic),71.82,332.13,Yes,1
+7413-087,Female,0,No,Yes,22,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),66.96,1608.35,Yes,1
+7412-088,Female,1,No,No,45,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),61.46,3000.4,Yes,1
+7411-089,Male,0,Yes,Yes,1,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),58.55,61.96,No,0
+7410-090,Male,1,No,No,31,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,66.51,2221.02,No,0
+7409-091,Female,0,No,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),28.07,424.31,Yes,1
+7408-092,Female,0,Yes,No,15,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),80.77,1319.32,No,0
+7407-093,Female,0,No,No,63,Yes,No,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Electronic check,75.26,4677.29,No,0
+7406-094,Female,0,Yes,Yes,9,Yes,Yes,DSL,No,No,No,No,No,No,One year,Yes,Credit card (automatic),68.25,648.7,No,0
+7405-095,Male,0,No,No,15,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),67.59,896.22,No,0
+7404-096,Female,0,No,No,1,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,53.16,55.72,Yes,1
+7403-097,Male,0,No,Yes,2,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Mailed check,80.02,0.0,No,0
+7402-098,Male,0,No,Yes,7,Yes,Yes,DSL,No,No,Yes,No,No,Yes,One year,No,Mailed check,51.43,201.91,No,0
+7401-099,Male,0,Yes,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,0.0,No,0
+7400-100,Male,0,No,Yes,23,Yes,Yes,DSL,No,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),28.95,477.09,No,0
+7399-101,Female,1,No,No,13,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,60.08,680.0,Yes,1
+7398-102,Male,1,Yes,No,19,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,22.23,389.65,Yes,1
+7397-103,Female,1,No,No,4,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,47.27,269.55,Yes,1
+7396-104,Female,1,No,Yes,8,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Two year,No,Bank transfer (automatic),61.8,684.24,Yes,1
+7395-105,Male,0,Yes,No,26,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check,47.53,1142.95,No,0
+7394-106,Male,0,No,No,72,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,One year,Yes,Mailed check,95.35,7132.56,No,0
+7393-107,Female,0,No,Yes,1,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),46.46,234.18,Yes,1
+7392-108,Male,0,Yes,No,53,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.0,1054.82,No,0
+7391-109,Male,0,No,No,20,No,No phone service,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,56.88,1168.3,Yes,1
+7390-110,Male,0,Yes,No,19,No,No phone service,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check,89.17,1758.02,No,0
+7389-111,Male,0,Yes,Yes,16,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,18.0,525.41,No,0
+7388-112,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,59.13,59.13,Yes,1
+7387-113,Female,0,No,Yes,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),65.6,398.2,No,0
+7386-114,Female,0,No,Yes,22,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),49.29,1092.75,No,0
+7385-115,Female,0,Yes,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Unknown,No,Credit card (automatic),29.38,404.76,Yes,1
+7384-116,Female,0,Yes,No,59,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),96.72,5975.25,No,0
+7383-117,Male,1,No,Yes,12,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,63.5,637.25,Yes,1
+7382-118,Female,0,Yes,Yes,3,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Two year,Yes,Electronic check,79.57,238.71,No,0
+7381-119,Female,0,No,Yes,30,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,83.05,2494.73,Yes,1
+7380-120,Female,1,No,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),45.65,545.08,No,0
+7379-121,Female,1,No,Yes,17,No,No phone service,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),73.15,1426.56,Yes,1
+7378-122,Male,1,No,Yes,28,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,76.6,2098.49,No,0
+7377-123,Male,0,Yes,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,33.56,1543.99,Yes,1
+7376-124,Male,0,No,No,37,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,56.71,2147.54,Yes,1
+7375-125,Male,0,No,No,27,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Mailed check,81.64,2020.74,No,0
+7374-126,Female,0,No,No,27,Yes,No,DSL,Yes,No,No,No,Yes,Yes,One year,No,Credit card (automatic),39.92,779.76,No,0
+7373-127,Female,0,Yes,Yes,70,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,49.49,3211.85,Yes,1
+7372-128,Male,0,No,No,8,Yes,Yes,DSL,No,No,No,No,No,No,One year,No,Credit card (automatic),18.0,209.28,No,0
+7371-129,Female,0,Yes,No,1,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Unknown,Yes,Mailed check,26.02,298.23,No,0
+7370-130,Male,0,Yes,No,7,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),45.34,325.17,Yes,1
+7369-131,Male,0,Yes,No,5,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),86.67,475.61,Yes,1
+7368-132,Male,0,No,No,26,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),75.85,2208.75,No,0
+7367-133,Male,0,No,No,24,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,71.86,1415.78,No,0
+7366-134,Female,0,No,Yes,21,No,No phone service,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Electronic check,53.75,1232.7,No,0
+7365-135,Male,0,No,No,1,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,85.58,83.26,Yes,1
+7364-136,Female,1,Yes,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,51.59,1712.43,No,0
+7363-137,Female,0,No,No,9,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),81.46,636.46,Yes,1
+7362-138,Male,0,Yes,No,26,Yes,No,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Credit card (automatic),81.86,1964.65,Yes,1
+7361-139,Female,0,No,Yes,19,No,No phone service,DSL,Yes,No,No,No,No,Yes,One year,No,Electronic check,57.54,1121.44,No,0
+7360-140,Female,0,No,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,509.84,Yes,1
+7359-141,Male,0,No,No,3,Yes,Yes,DSL,No,Yes,No,No,No,Yes,One year,No,Electronic check,66.42,371.44,Yes,1
+7358-142,Male,0,No,No,2,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),47.41,0.0,Yes,1
+7357-143,Male,0,Yes,No,42,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),48.73,1778.62,No,0
+7356-144,Male,0,Yes,Yes,60,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,743.59,No,0
+7355-145,Male,1,No,No,25,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,One year,No,Electronic check,59.45,1749.35,No,0
+7354-146,Female,0,Yes,No,2,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),79.63,0.0,No,0
+7353-147,Female,0,Yes,No,12,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),62.58,685.87,No,0
+7352-148,Male,1,No,No,31,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Mailed check,70.76,2457.92,No,0
+7351-149,Male,1,No,No,36,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),72.56,2289.24,Yes,1
+7350-150,Female,0,Yes,No,3,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,One year,No,Credit card (automatic),41.71,423.59,No,0
+7349-151,Male,0,Yes,Yes,1,Yes,No,DSL,No,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),49.41,0.0,No,0
+7348-152,Male,0,No,No,29,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.0,292.28,No,0
+7347-153,Male,0,No,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,130.53,Yes,1
+7346-154,Female,0,Yes,No,7,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),63.99,303.44,No,0
+7345-155,Male,0,Yes,No,1,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,57.09,145.26,No,0
+7344-156,Female,0,Yes,No,18,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,60.93,967.11,No,0
+7343-157,Female,1,Yes,Yes,45,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,No,Electronic check,38.69,1358.9,No,0
+7342-158,Male,1,Yes,No,72,Yes,Yes,DSL,No,No,No,No,Yes,No,Two year,Yes,Electronic check,50.59,3598.23,No,0
+7341-159,Female,0,No,Yes,20,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,53.68,802.34,Yes,1
+7340-160,Male,0,No,No,17,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,71.19,1251.06,Yes,1
+7339-161,Female,0,No,Yes,2,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),55.73,0.0,No,0
+7338-162,Female,0,Yes,No,19,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic),71.57,1262.19,Yes,1
+7337-163,Female,0,No,No,11,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,67.83,782.64,Yes,1
+7336-164,Male,0,Yes,Yes,22,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,95.08,2049.28,No,0
+7335-165,Female,0,No,No,11,No,No phone service,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),62.46,737.13,No,0
+7334-166,Male,0,No,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.0,244.06,No,0
+7333-167,Male,0,Yes,Yes,2,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic),51.03,0.0,No,0
+7332-168,Male,0,No,No,9,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,55.83,489.57,Yes,1
+7331-169,Female,0,Yes,No,2,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),41.05,0.0,Yes,1
+7330-170,Female,0,No,No,4,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,25.47,151.36,Yes,1
+7329-171,Male,1,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),40.24,2837.35,No,0
+7328-172,Female,0,Yes,Yes,14,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic),50.0,724.56,No,0
+7327-173,Male,0,No,Yes,18,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic),77.81,1463.81,No,0
+7326-174,Female,0,Yes,Yes,49,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Two year,No,Credit card (automatic),45.89,2483.16,No,0
+7325-175,Male,0,No,Yes,72,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Two year,No,Electronic check,76.42,5406.69,No,0
+7324-176,Female,0,Yes,No,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.0,171.04,No,0
+7323-177,Male,0,No,No,40,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Mailed check,73.07,2955.92,No,0
+7322-178,Female,0,No,No,9,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),41.19,103.6,No,0
+7321-179,Male,0,No,No,8,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,92.74,609.88,Yes,1
+7320-180,Male,1,Yes,Yes,12,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),31.45,621.84,No,0
+7319-181,Male,0,Yes,Yes,26,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),88.48,2313.03,Yes,1
+7318-182,Female,0,Yes,No,27,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,No,Mailed check,70.58,1529.87,No,0
+7317-183,Female,1,Yes,Yes,9,No,No phone service,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,62.66,204.52,Yes,1
+7316-184,Male,0,No,No,3,Yes,Yes,DSL,Yes,No,No,No,Yes,No,One year,Yes,Electronic check,57.51,204.93,No,0
+7315-185,Female,1,No,No,24,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),31.0,916.48,No,0
+7314-186,Female,0,No,No,3,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,90.5,0.0,Yes,1
+7313-187,Female,0,No,No,20,Yes,Yes,DSL,No,Yes,No,No,No,No,Two year,Yes,Credit card (automatic),59.7,1283.89,No,0
+7312-188,Female,0,No,No,28,No,No phone service,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),56.64,1851.98,No,0
+7311-189,Male,0,No,No,28,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Bank transfer (automatic),70.83,2360.94,No,0
+7310-190,Male,0,Yes,No,33,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),99.26,3275.56,No,0
+7309-191,Female,0,No,No,49,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,90.22,4521.9,No,0
+7308-192,Female,0,No,No,16,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),83.63,911.47,Yes,1
+7307-193,Female,0,No,No,31,No,No phone service,DSL,Yes,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),66.94,2494.94,No,0
+7306-194,Male,0,Yes,No,23,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),80.49,1736.21,Yes,1
+7305-195,Male,1,Yes,No,4,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,87.38,162.83,Yes,1
+7304-196,Female,1,Yes,No,1,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),48.15,0.0,Yes,1
+7303-197,Female,1,No,No,8,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,No,Electronic check,49.67,699.72,Yes,1
+7302-198,Female,0,No,Yes,14,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),21.04,736.1,Yes,1
+7301-199,Female,0,Yes,No,23,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),18.0,439.08,No,0
+7300-200,Female,0,No,No,45,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),39.17,1962.48,No,0
+7299-201,Male,0,Yes,No,5,No,No phone service,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),44.2,229.62,No,0
+7298-202,Male,0,Yes,Yes,3,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,107.28,114.28,No,0
+7297-203,Female,0,Yes,No,72,Yes,No,DSL,Yes,No,Yes,No,No,No,Two year,Yes,Credit card (automatic),57.04,4402.36,No,0
+7296-204,Female,0,No,No,2,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),25.43,0.0,No,0
+7295-205,Male,0,No,No,15,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,36.66,857.07,Yes,1
+7294-206,Male,0,Yes,No,21,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),27.34,833.93,Yes,1
+7293-207,Female,0,No,No,18,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,No,Electronic check,57.71,1161.66,No,0
+7292-208,Male,0,Yes,No,2,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),76.57,518.94,No,0
+7291-209,Male,1,No,No,1,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,75.01,521.48,Yes,1
+7290-210,Female,0,No,Yes,2,No,No phone service,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic),78.98,122.91,Yes,1
+7289-211,Female,0,No,No,21,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Two year,Yes,Electronic check,66.08,1225.89,No,0
+7288-212,Female,0,Yes,Yes,18,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,46.13,457.48,No,0
+7287-213,Male,0,No,No,6,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Mailed check,90.82,993.85,Yes,1
+7286-214,Female,0,No,Yes,24,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Unknown,Yes,Electronic check,45.51,1004.25,Yes,1
+7285-215,Male,0,Yes,Yes,41,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),91.09,3961.84,No,0
+7284-216,Male,0,No,Yes,1,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,76.63,0.0,Yes,1
+7283-217,Female,0,Yes,Yes,16,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),43.16,998.28,Yes,1
+7282-218,Female,0,No,No,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.0,363.98,No,0
+7281-219,Female,0,Yes,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.0,0.0,No,0
+7280-220,Female,1,No,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),37.45,257.89,No,0
+7279-221,Female,0,No,Yes,22,Yes,No,DSL,Yes,No,No,No,Yes,No,Two year,No,Mailed check,54.63,1095.48,No,0
+7278-222,Male,0,Yes,Yes,54,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,21.57,1284.3,No,0
+7277-223,Male,1,Yes,Yes,39,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,60.64,2354.53,Yes,1
+7276-224,Male,0,Yes,Yes,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,485.54,No,0
+7275-225,Male,0,Yes,No,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.0,558.0,No,0
+7274-226,Female,0,Yes,Yes,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,45.17,318.67,Yes,1
+7273-227,Male,0,No,No,24,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),56.61,1241.91,No,0
+7272-228,Female,1,Yes,Yes,15,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,18.0,678.99,No,0
+7271-229,Female,0,Yes,Yes,5,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),64.01,365.08,Yes,1
+7270-230,Female,1,No,No,29,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,32.3,539.97,No,0
+7269-231,Female,0,Yes,No,19,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Electronic check,50.43,854.16,No,0
+7268-232,Female,0,No,Yes,10,Yes,No,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),74.27,762.11,No,0
+7267-233,Male,0,No,Yes,58,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,62.89,4016.8,Yes,1
+7266-234,Male,0,No,No,1,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),55.33,261.07,No,0
+7265-235,Female,0,No,Yes,9,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),39.34,169.67,Yes,1
+7264-236,Male,1,No,Yes,1,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Two year,Yes,Electronic check,50.23,533.9,Yes,1
+7263-237,Male,0,Yes,No,34,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),29.15,984.77,No,0
+7262-238,Female,1,Yes,No,29,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,75.67,2443.57,No,0
+7261-239,Male,0,Yes,No,9,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),96.3,635.7,No,0
+7260-240,Female,1,No,No,27,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,90.14,1954.26,Yes,1
+7259-241,Female,0,Yes,No,12,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.0,0.0,No,0
+7258-242,Female,0,No,No,33,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Two year,Yes,Electronic check,62.09,1399.05,No,0
+7257-243,Male,1,No,No,14,No,No phone service,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,65.25,1335.93,Yes,1
+7256-244,Male,0,No,No,12,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Mailed check,85.82,1072.77,No,0
+7255-245,Female,0,No,Yes,65,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,72.24,4510.36,No,0
+7254-246,Male,0,Yes,No,6,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,72.55,525.8,Yes,1
+7253-247,Female,0,No,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),23.01,106.88,No,0
+7252-248,Female,1,No,No,21,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),76.67,1734.31,No,0
+7251-249,Female,0,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Electronic check,78.69,5907.85,Yes,1
+7250-250,Male,0,Yes,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,43.38,419.19,No,0
+7249-251,Male,0,No,Yes,1,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.0,0.0,No,0
+7248-252,Female,0,No,No,9,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,61.92,722.82,No,0
+7247-253,Male,0,No,Yes,16,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Unknown,No,Electronic check,18.0,448.47,No,0
+7246-254,Male,0,No,No,4,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,No,Electronic check,81.35,345.53,No,0
+7245-255,Female,0,No,Yes,25,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,No,Credit card (automatic),93.2,2765.41,Yes,1
+7244-256,Female,0,No,No,72,Yes,No,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),55.49,3907.9,Yes,1
+7243-257,Female,0,Yes,Yes,14,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,78.03,912.51,No,0
+7242-258,Female,0,Yes,No,10,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,96.75,1051.09,Yes,1
+7241-259,Male,0,Yes,No,12,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),71.12,718.41,Yes,1
+7240-260,Female,0,No,Yes,2,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Mailed check,92.08,283.26,Yes,1
+7239-261,Female,0,No,No,51,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),54.53,2614.42,No,0
+7238-262,Male,0,No,No,12,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),66.78,721.34,Yes,1
+7237-263,Female,0,Yes,Yes,11,Yes,No,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),67.99,1126.04,No,0
+7236-264,Female,0,No,No,25,No,No phone service,Fiber optic,No,No,No,No,No,No,One year,No,Electronic check,64.69,1617.25,No,0
+7235-265,Female,0,No,Yes,14,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),56.28,628.15,No,0
+7234-266,Female,0,No,No,25,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),76.14,2137.67,Yes,1
+7233-267,Female,0,No,No,1,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,55.29,0.0,No,0
+7232-268,Male,0,Yes,No,40,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),44.57,1644.4,No,0
+7231-269,Male,0,No,No,67,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Unknown,Yes,Electronic check,60.51,4169.47,No,0
+7230-270,Female,0,Yes,Yes,25,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,44.56,1301.57,No,0
+7229-271,Female,1,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),32.98,2618.59,No,0
+7228-272,Female,0,No,No,3,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),80.44,91.88,No,0
+7227-273,Female,0,No,No,15,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),77.07,1275.27,Yes,1
+7226-274,Female,0,No,No,22,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Unknown,Yes,Bank transfer (automatic),83.61,1746.26,No,0
+7225-275,Female,0,No,No,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,36.35,605.94,No,0
+7224-276,Female,0,No,No,12,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,44.96,780.21,No,0
+7223-277,Female,1,No,No,9,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,67.06,493.63,No,0
+7222-278,Female,0,No,No,3,No,No phone service,Fiber optic,Yes,Yes,Yes,No,No,No,Two year,Yes,Electronic check,99.53,354.22,Yes,1
+7221-279,Female,0,Yes,No,12,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),59.67,687.49,No,0
+7220-280,Female,0,Yes,No,4,No,No phone service,Fiber optic,Yes,No,No,Yes,No,No,Two year,No,Electronic check,97.0,173.83,No,0
+7219-281,Male,0,Yes,Yes,31,Yes,No,DSL,No,No,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic),46.76,1642.77,No,0
+7218-282,Male,0,Yes,No,5,Yes,No,DSL,No,No,No,No,Yes,No,One year,No,Credit card (automatic),42.22,323.16,No,0
+7217-283,Male,0,Yes,No,1,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Mailed check,74.44,0.0,Yes,1
+7216-284,Female,0,Yes,No,19,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,65.74,1304.52,Yes,1
+7215-285,Male,0,Yes,Yes,21,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,One year,No,Electronic check,83.68,1602.61,No,0
+7214-286,Male,0,No,No,49,No,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),55.57,2942.52,No,0
+7213-287,Female,0,Yes,No,20,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),61.52,941.28,No,0
+7212-288,Male,0,No,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,18.0,108.7,Yes,1
+7211-289,Female,0,Yes,Yes,38,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,47.67,1883.72,Yes,1
+7210-290,Male,0,No,Yes,18,Yes,Yes,Fiber optic,No,No,No,No,No,No,Two year,Yes,Electronic check,56.07,1020.11,No,0
+7209-291,Male,0,Yes,No,1,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,43.74,196.33,Yes,1
+7208-292,Female,0,Yes,No,20,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),62.82,952.79,No,0
+7207-293,Male,0,No,No,57,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),87.28,5305.53,No,0
+7206-294,Male,0,Yes,No,12,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,32.9,499.85,No,0
+7205-295,Female,0,Yes,Yes,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,25.28,474.18,No,0
+7204-296,Female,0,Yes,No,3,Yes,Yes,DSL,No,No,No,No,No,No,Two year,No,Electronic check,37.35,286.9,No,0
+7203-297,Male,0,Yes,Yes,3,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),79.44,235.99,Yes,1
+7202-298,Female,0,Yes,No,13,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,45.66,336.73,No,0
+7201-299,Male,0,Yes,No,21,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),54.23,1026.12,Yes,1
+7200-300,Male,0,No,No,2,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,66.99,451.9,Yes,1
+7199-301,Female,1,No,No,67,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),61.2,4377.23,Yes,1
+7198-302,Female,0,No,No,33,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,50.26,1534.68,Yes,1
+7197-303,Female,0,Yes,No,21,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,0.0,Yes,1
+7196-304,Female,0,No,Yes,42,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),69.2,2863.79,Yes,1
+7195-305,Female,1,Yes,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),32.31,7.09,Yes,1
+7194-306,Female,0,Yes,No,15,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,70.08,1001.27,Yes,1
+7193-307,Male,0,No,Yes,23,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,32.09,843.69,Yes,1
+7192-308,Female,0,Yes,No,42,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,88.14,3877.15,No,0
+7191-309,Male,0,Yes,No,36,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,45.01,1818.28,Yes,1
+7190-310,Male,0,No,No,7,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.0,215.14,No,0
+7189-311,Male,1,No,No,67,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),104.68,6653.45,No,0
+7188-312,Male,0,No,No,3,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,44.45,65.1,No,0
+7187-313,Female,0,No,Yes,49,No,No phone service,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,66.13,3701.34,No,0
+7186-314,Female,0,No,Yes,72,Yes,Yes,DSL,Yes,No,No,No,No,No,Two year,Yes,Electronic check,63.43,4641.9,No,0
+7185-315,Female,0,Yes,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,25.85,176.97,No,0
+7184-316,Male,0,Yes,No,30,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,59.23,1848.8,No,0
+7183-317,Male,0,Yes,Yes,1,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),75.65,158.72,Yes,1
+7182-318,Male,0,Yes,No,12,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Electronic check,74.08,412.33,No,0
+7181-319,Male,0,Yes,No,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),19.22,278.86,No,0
+7180-320,Female,0,No,No,20,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),77.67,1545.81,No,0
+7179-321,Female,0,No,Yes,65,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),50.31,3526.46,Yes,1
+7178-322,Female,1,No,No,26,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Credit card (automatic),85.32,2227.9,No,0
+7177-323,Male,0,Yes,No,15,No,No phone service,Fiber optic,No,No,Yes,Yes,No,No,One year,No,Bank transfer (automatic),82.34,905.72,No,0
+7176-324,Female,1,No,No,39,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),65.48,2639.58,Yes,1
+7175-325,Female,0,No,No,72,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Two year,Yes,Electronic check,71.75,5005.57,Yes,1
+7174-326,Female,0,No,No,1,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,53.61,0.0,No,0
+7173-327,Female,0,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,41.97,2854.68,Yes,1
+7172-328,Male,0,No,Yes,2,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),53.92,216.33,Yes,1
+7171-329,Male,0,Yes,No,40,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),55.13,2457.04,Yes,1
+7170-330,Male,0,Yes,No,7,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,44.02,404.74,No,0
+7169-331,Female,0,Yes,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.0,180.4,Yes,1
+7168-332,Male,0,No,Yes,13,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.0,328.61,No,0
+7167-333,Male,1,No,Yes,24,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),61.05,1485.48,No,0
+7166-334,Male,1,Yes,No,11,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),19.34,352.09,Yes,1
+7165-335,Male,0,Yes,No,1,No,No phone service,DSL,No,Yes,No,No,Yes,No,Two year,No,Credit card (automatic),65.5,0.0,No,0
+7164-336,Female,0,Yes,No,21,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,88.3,1876.62,No,0
+7163-337,Female,0,Yes,No,55,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Electronic check,64.09,3316.16,No,0
+7162-338,Male,0,Yes,No,11,No,No phone service,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,66.96,969.1,Yes,1
+7161-339,Male,0,Yes,No,5,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,69.18,316.46,Yes,1
+7160-340,Male,0,No,No,14,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,18.0,258.19,No,0
+7159-341,Male,0,Yes,No,1,No,No phone service,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),56.35,0.0,No,0
+7158-342,Male,1,Yes,No,41,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),69.44,3050.61,Yes,1
+7157-343,Male,0,Yes,Yes,42,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),57.38,2535.61,No,0
+7156-344,Male,0,No,No,21,No,No phone service,Fiber optic,No,Yes,No,Yes,No,No,Two year,No,Electronic check,95.24,2111.5,No,0
+7155-345,Female,0,No,No,10,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,32.69,164.32,Yes,1
+7154-346,Female,0,No,Yes,38,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,80.77,2914.72,Yes,1
+7153-347,Male,0,Yes,Yes,19,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,68.48,1345.88,Yes,1
+7152-348,Male,1,No,No,41,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),98.51,3900.11,Yes,1
+7151-349,Female,0,Yes,Yes,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,25.11,664.58,No,0
+7150-350,Female,1,No,Yes,36,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,49.6,1353.47,Yes,1
+7149-351,Female,0,No,No,21,No,No phone service,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),51.28,1076.88,No,0
+7148-352,Female,0,No,No,12,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,70.6,1206.53,No,0
+7147-353,Male,0,No,No,72,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Credit card (automatic),52.86,3893.68,No,0
+7146-354,Male,0,No,Yes,18,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,43.5,816.3,No,0
+7145-355,Female,1,Yes,Yes,22,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),43.23,1348.01,No,0
+7144-356,Male,1,No,No,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.0,0.0,Yes,1
+7143-357,Female,0,Yes,No,23,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),21.41,329.34,No,0
+7142-358,Female,0,No,No,20,Yes,No,DSL,Yes,No,Yes,No,Yes,No,Two year,Yes,Electronic check,59.5,1109.82,No,0
+7141-359,Female,0,Yes,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.0,243.67,No,0
+7140-360,Male,1,Yes,No,1,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,No,Mailed check,67.94,243.07,Yes,1
+7139-361,Female,0,Yes,Yes,22,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Electronic check,78.45,1552.72,No,0
+7138-362,Male,0,Yes,No,34,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Credit card (automatic),67.56,2496.51,Yes,1
+7137-363,Female,0,No,Yes,17,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,60.49,947.72,Yes,1
+7136-364,Female,0,No,No,6,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,63.82,625.23,Yes,1
+7135-365,Male,0,Yes,No,26,No,No phone service,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,46.89,1012.57,No,0
+7134-366,Female,0,Yes,No,2,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,No,Bank transfer (automatic),60.45,96.24,Yes,1
+7133-367,Female,1,No,Yes,13,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,72.61,845.86,No,0
+7132-368,Male,0,Yes,Yes,4,Yes,No,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,89.62,569.67,No,0
+7131-369,Male,0,No,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.0,0.0,No,0
+7130-370,Male,1,No,Yes,5,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),65.23,317.65,Yes,1
+7129-371,Male,0,No,No,11,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),69.22,862.83,Yes,1
+7128-372,Male,1,No,Yes,1,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Mailed check,44.69,153.74,Yes,1
+7127-373,Female,0,Yes,No,12,Yes,No,Fiber optic,No,No,No,No,Yes,No,Unknown,Yes,Mailed check,86.47,1215.07,No,0
+7126-374,Male,0,No,No,17,Yes,Yes,DSL,No,Yes,No,No,No,No,Two year,Yes,Electronic check,19.44,372.65,No,0
+7125-375,Male,1,Yes,No,15,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Two year,No,Electronic check,47.03,621.86,No,0
+7124-376,Female,0,Yes,No,11,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,No,Electronic check,82.27,835.08,No,0
+7123-377,Male,0,No,Yes,43,Yes,No,Fiber optic,Yes,No,No,No,No,No,One year,No,Mailed check,65.59,2825.44,No,0
+7122-378,Female,0,Yes,Yes,3,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,57.69,222.98,No,0
+7121-379,Male,0,No,No,16,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),61.61,956.35,No,0
+7120-380,Male,0,No,No,1,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,83.6,87.44,No,0
+7119-381,Female,0,No,No,1,Yes,No,DSL,Yes,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),58.16,0.0,Yes,1
+7118-382,Female,1,No,Yes,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.0,360.0,No,0
+7117-383,Female,0,Yes,Yes,20,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,76.84,1573.08,Yes,1
+7116-384,Female,0,Yes,Yes,50,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Two year,No,Credit card (automatic),63.97,3398.84,No,0
+7115-385,Female,0,No,No,19,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check,66.18,1257.41,No,0
+7114-386,Male,0,Yes,Yes,72,Yes,No,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Electronic check,77.25,5214.24,Yes,1
+7113-387,Male,0,No,No,1,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),18.0,0.0,Yes,1
+7112-388,Female,1,No,Yes,2,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,56.67,73.35,Yes,1
+7111-389,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,43.96,192.54,Yes,1
+7110-390,Female,0,Yes,No,4,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,106.63,12.45,Yes,1
+7109-391,Male,0,Yes,No,18,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Two year,No,Electronic check,47.98,871.84,No,0
+7108-392,Male,0,Yes,No,24,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),81.2,2051.43,Yes,1
+7107-393,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,One year,No,Electronic check,69.47,0.0,Yes,1
+7106-394,Male,0,No,No,70,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,42.95,3006.5,No,0
+7105-395,Female,0,Yes,No,44,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,41.17,1686.04,Yes,1
+7104-396,Female,0,Yes,No,8,Yes,No,DSL,No,Yes,No,No,No,No,Two year,Yes,Mailed check,78.79,484.37,No,0
+7103-397,Male,0,Yes,No,1,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),34.34,0.0,Yes,1
+7102-398,Female,0,No,Yes,4,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Electronic check,99.15,254.48,Yes,1
+7101-399,Female,0,No,No,3,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),55.83,304.22,No,0
+7100-400,Male,0,Yes,Yes,3,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),59.32,30.97,No,0
+7099-401,Female,0,Yes,Yes,17,No,No phone service,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),65.99,941.28,No,0
+7098-402,Female,0,Yes,No,6,No,No phone service,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,65.69,747.75,Yes,1
+7097-403,Female,0,Yes,No,10,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Mailed check,54.37,735.86,Yes,1
+7096-404,Male,0,No,No,72,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Credit card (automatic),56.26,3678.43,No,0
+7095-405,Female,0,No,No,27,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),43.16,1012.4,No,0
+7094-406,Male,1,Yes,No,71,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,76.63,5489.13,No,0
+7093-407,Male,0,Yes,No,3,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,22.55,132.4,Yes,1
+7092-408,Female,0,No,Yes,11,Yes,No,DSL,No,Yes,No,No,No,Yes,Two year,Yes,Mailed check,59.32,354.37,No,0
+7091-409,Male,1,Yes,Yes,19,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),95.13,2039.13,No,0
+7090-410,Male,0,No,No,1,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,One year,No,Electronic check,69.43,234.48,No,0
+7089-411,Female,0,Yes,Yes,1,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),81.35,177.73,No,0
+7088-412,Female,0,No,Yes,26,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),85.77,2501.43,No,0
+7087-413,Female,0,Yes,No,24,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),89.6,2240.84,No,0
+7086-414,Female,0,No,No,12,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Electronic check,87.3,1137.29,No,0
+7085-415,Male,1,No,No,16,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,No,Mailed check,65.4,1357.93,Yes,1
+7084-416,Male,0,Yes,No,12,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),58.44,921.58,No,0
+7083-417,Male,0,Yes,No,1,Yes,No,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),35.23,0.0,Yes,1
+7082-418,Female,0,Yes,Yes,9,Yes,No,DSL,No,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),62.48,688.99,Yes,1
+7081-419,Female,1,Yes,Yes,4,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,74.12,163.61,No,0
+7080-420,Female,0,Yes,No,2,Yes,No,DSL,No,No,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),55.35,211.53,No,0
+7079-421,Female,0,Yes,No,72,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,85.41,6244.69,Yes,1
+7078-422,Male,0,No,No,21,No,No phone service,DSL,Yes,No,No,No,Yes,No,One year,Yes,Electronic check,36.88,497.86,No,0
+7077-423,Male,0,Yes,Yes,31,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),94.52,2905.84,No,0
+7076-424,Male,1,Yes,No,9,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,83.53,804.79,No,0
+7075-425,Female,1,No,No,11,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),53.94,506.09,No,0
+7074-426,Male,0,Yes,No,6,No,No phone service,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,No,Electronic check,52.77,379.56,Yes,1
+7073-427,Female,1,No,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),62.21,285.6,Yes,1
+7072-428,Male,0,Yes,No,4,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,92.81,365.13,Yes,1
+7071-429,Male,1,No,No,38,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Unknown,Yes,Bank transfer (automatic),71.52,2762.84,No,0
+7070-430,Male,0,No,No,27,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Electronic check,57.16,1820.02,No,0
+7069-431,Female,0,No,No,19,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Bank transfer (automatic),70.27,1429.8,Yes,1
+7068-432,Female,0,No,No,15,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),81.73,1266.12,No,0
+7067-433,Male,0,Yes,No,61,Yes,No,DSL,No,Yes,No,No,No,No,Two year,No,Electronic check,49.47,2825.86,Yes,1
+7066-434,Male,0,No,No,1,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,54.56,188.76,Yes,1
+7065-435,Female,0,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),41.95,359.69,Yes,1
+7064-436,Male,0,Yes,Yes,10,Yes,No,DSL,No,No,Yes,No,No,Yes,One year,No,Bank transfer (automatic),57.21,828.8,No,0
+7063-437,Female,0,Yes,No,36,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),72.06,2603.39,No,0
+7062-438,Female,0,No,No,72,Yes,Yes,DSL,No,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),41.33,2612.56,Yes,1
+7061-439,Male,0,Yes,No,6,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,51.92,0.0,No,0
+7060-440,Male,1,No,No,49,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,92.27,4668.2,Yes,1
+7059-441,Female,0,No,No,42,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,44.85,1769.87,No,0
+7058-442,Male,0,No,Yes,6,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,52.73,403.74,Yes,1
+7057-443,Male,0,No,No,12,No,No phone service,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),75.75,909.05,No,0
+7056-444,Female,1,Yes,No,12,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,40.16,448.58,Yes,1
+7055-445,Female,0,Yes,No,72,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),63.79,4573.81,Yes,1
+7054-446,Female,0,Yes,No,4,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),71.69,113.68,No,0
+7053-447,Female,0,Yes,No,38,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),55.7,2113.45,Yes,1
+7052-448,Male,1,Yes,No,9,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),89.21,685.95,Yes,1
+7051-449,Male,0,Yes,Yes,31,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,78.12,2347.33,No,0
+7050-450,Female,0,Yes,No,13,Yes,No,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Credit card (automatic),57.16,678.33,Yes,1
+7049-451,Female,0,No,No,20,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,71.67,1388.04,Yes,1
+7048-452,Male,1,No,No,42,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,65.11,2919.21,No,0
+7047-453,Female,0,Yes,No,39,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),92.75,3591.11,No,0
+7046-454,Male,0,No,No,48,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,30.78,1682.05,No,0
+7045-455,Male,1,Yes,Yes,1,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),24.36,331.93,No,0
+7044-456,Male,0,Yes,No,28,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),80.0,2410.94,Yes,1
+7043-457,Male,0,No,No,3,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),80.11,347.21,Yes,1
+7042-458,Male,0,No,No,12,No,No phone service,DSL,No,No,Yes,No,No,No,Unknown,No,Electronic check,41.08,558.38,No,0
+7041-459,Male,0,Yes,No,19,No,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),57.89,1273.02,No,0
+7040-460,Male,0,No,Yes,12,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Electronic check,91.89,1120.52,Yes,1
+7039-461,Female,0,No,Yes,17,Yes,No,DSL,No,Yes,No,No,No,Yes,Two year,No,Credit card (automatic),51.89,1079.04,Yes,1
+7038-462,Female,0,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,21.94,1702.62,No,0
+7037-463,Female,0,No,No,3,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),51.36,82.12,Yes,1
+7036-464,Female,1,No,Yes,27,Yes,No,DSL,No,No,Yes,No,Yes,No,Two year,No,Electronic check,20.29,727.06,No,0
+7035-465,Male,0,Yes,No,12,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,55.31,682.0,No,0
+7034-466,Male,1,Yes,No,3,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,74.53,202.35,Yes,1
+7033-467,Female,0,Yes,No,4,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,No,Electronic check,62.31,154.01,No,0
+7032-468,Male,1,Yes,No,71,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic),52.68,3773.52,No,0
+7031-469,Female,0,No,Yes,50,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,41.79,2288.84,No,0
+7030-470,Male,0,Yes,Yes,57,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,Yes,Electronic check,81.46,4821.17,No,0
+7029-471,Female,0,No,No,72,Yes,No,DSL,Yes,No,No,Yes,No,No,Two year,No,Bank transfer (automatic),84.59,6161.01,No,0
+7028-472,Male,1,No,No,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,40.74,323.61,Yes,1
+7027-473,Female,0,No,No,10,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Mailed check,49.83,752.69,No,0
+7026-474,Female,0,No,No,26,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),67.82,1733.31,Yes,1
+7025-475,Female,0,No,No,15,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,60.05,677.7,Yes,1
+7024-476,Male,0,Yes,No,13,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Electronic check,61.27,1056.68,No,0
+7023-477,Female,0,No,No,10,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,48.07,374.75,No,0
+7022-478,Female,0,Yes,No,21,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,30.59,504.34,No,0
+7021-479,Female,0,No,No,20,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,84.39,1328.54,No,0
+7020-480,Female,0,Yes,Yes,4,Yes,No,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,53.53,328.37,No,0
+7019-481,Female,0,No,No,15,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),53.78,482.47,No,0
+7018-482,Male,0,No,Yes,19,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,76.96,1312.26,No,0
+7017-483,Female,0,Yes,No,20,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,78.52,1570.4,Yes,1
+7016-484,Female,0,Yes,No,5,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Mailed check,87.64,582.6,Yes,1
+7015-485,Female,0,No,No,32,No,No phone service,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),50.73,1493.16,No,0
+7014-486,Male,0,No,No,1,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),70.3,43.47,No,0
+7013-487,Male,0,No,Yes,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.0,5.48,No,0
+7012-488,Female,0,No,Yes,36,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),69.24,2382.81,No,0
+7011-489,Female,0,Yes,No,19,No,No phone service,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,66.61,1318.78,No,0
+7010-490,Male,0,Yes,Yes,7,Yes,No,DSL,No,No,Yes,No,No,No,Two year,Yes,Electronic check,54.3,279.76,No,0
+7009-491,Female,0,Yes,No,28,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,43.0,1155.26,No,0
+7008-492,Male,0,No,No,20,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,32.69,360.87,No,0
+7007-493,Male,0,Yes,No,38,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,38.58,1692.76,No,0
+7006-494,Male,0,No,No,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,18.03,661.01,No,0
+7005-495,Male,0,No,Yes,22,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,48.53,1226.35,Yes,1
+7004-496,Female,0,No,No,16,Yes,Yes,DSL,No,No,No,Yes,No,No,Two year,Yes,Electronic check,44.86,975.86,No,0
+7003-497,Male,0,No,No,3,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,39.84,0.0,Yes,1
+7002-498,Female,0,No,Yes,7,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,42.11,223.08,No,0
+7001-499,Female,1,Yes,No,13,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),91.25,807.32,Yes,1
+7000-500,Female,0,No,Yes,21,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,One year,No,Electronic check,94.36,2609.6,No,0
+6999-501,Female,0,No,No,17,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,No,Bank transfer (automatic),40.74,662.6,No,0
+6998-502,Male,0,No,No,8,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),56.39,658.83,Yes,1
+6997-503,Female,0,No,Yes,1,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,49.0,0.0,No,0
+6996-504,Female,0,Yes,No,16,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,26.32,620.44,Yes,1
+6995-505,Male,0,Yes,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,515.52,No,0
+6994-506,Female,0,No,No,31,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),81.62,2518.29,No,0
+6993-507,Female,0,Yes,No,1,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,85.29,0.0,No,0
+6992-508,Female,0,No,No,21,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check,83.54,1726.58,Yes,1
+6991-509,Female,0,No,Yes,68,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,24.85,1244.75,No,0
+6990-510,Female,0,Yes,No,4,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),69.68,271.14,No,0
+6989-511,Male,0,No,Yes,15,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,45.24,842.79,No,0
+6988-512,Female,1,Yes,No,2,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),87.22,174.44,Yes,1
+6987-513,Female,0,No,No,23,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,46.2,1005.71,Yes,1
+6986-514,Male,0,No,No,19,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),40.0,865.52,No,0
+6985-515,Male,0,No,No,12,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,38.53,583.13,No,0
+6984-516,Male,0,Yes,Yes,17,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,74.83,940.1,No,0
+6983-517,Female,1,Yes,No,54,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),54.29,2949.65,Yes,1
+6982-518,Female,0,No,Yes,5,Yes,No,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),50.0,850.94,No,0
+6981-519,Male,1,No,Yes,1,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,28.14,0.0,Yes,1
+6980-520,Female,0,No,Yes,47,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,43.7,2036.92,No,0
+6979-521,Male,1,Yes,No,20,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),65.57,1699.7,No,0
+6978-522,Female,0,Yes,Yes,53,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),73.12,4096.07,No,0
+6977-523,Female,0,Yes,Yes,21,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,64.02,1241.76,Yes,1
+6976-524,Female,0,No,Yes,39,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),39.44,1579.39,Yes,1
+6975-525,Male,0,Yes,Yes,13,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,58.23,756.59,No,0
+6974-526,Male,0,Yes,No,33,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,88.12,2758.51,Yes,1
+6973-527,Male,0,No,No,58,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),73.67,4258.11,No,0
+6972-528,Male,0,Yes,No,20,Yes,Yes,Fiber optic,No,No,No,No,No,No,Two year,Yes,Electronic check,79.18,1527.65,No,0
+6971-529,Female,0,No,No,4,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),41.52,188.62,Yes,1
+6970-530,Female,0,No,Yes,7,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),55.67,0.0,Yes,1
+6969-531,Female,0,No,No,5,Yes,No,DSL,Yes,No,No,Yes,No,No,Two year,No,Bank transfer (automatic),47.15,0.0,No,0
+6968-532,Female,0,Yes,No,6,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,42.0,243.75,Yes,1
+6967-533,Female,0,Yes,Yes,8,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,75.24,944.91,Yes,1
+6966-534,Female,0,No,Yes,19,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,119.29,2282.87,Yes,1
+6965-535,Female,0,No,Yes,21,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),80.43,1622.66,Yes,1
+6964-536,Female,0,No,Yes,13,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),111.04,1594.33,No,0
+6963-537,Male,0,Yes,No,22,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Mailed check,63.53,1366.03,No,0
+6962-538,Male,0,No,No,2,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),60.55,494.71,No,0
+6961-539,Male,0,No,Yes,2,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),60.22,119.65,Yes,1
+6960-540,Female,0,No,Yes,4,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,81.71,466.94,Yes,1
+6959-541,Female,0,No,No,17,Yes,No,DSL,No,Yes,No,Yes,No,No,One year,Yes,Mailed check,82.44,1250.62,No,0
+6958-542,Male,0,No,Yes,5,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),61.37,407.47,No,0
+6957-543,Female,0,No,No,7,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,23.8,221.6,No,0
+6956-544,Female,1,Yes,No,12,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),33.56,391.43,Yes,1
+6955-545,Male,0,No,Yes,40,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,67.37,2594.45,No,0
+6954-546,Male,0,Yes,Yes,1,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),93.3,0.0,Yes,1
+6953-547,Female,0,Yes,No,25,Yes,No,DSL,Yes,Yes,No,No,No,No,One year,Yes,Electronic check,55.6,1446.4,No,0
+6952-548,Female,0,Yes,No,26,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Mailed check,59.99,1685.51,No,0
+6951-549,Female,0,Yes,No,38,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Unknown,No,Electronic check,75.4,2839.84,No,0
+6950-550,Female,1,Yes,No,64,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,26.26,1738.21,Yes,1
+6949-551,Female,0,Yes,Yes,1,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,71.22,71.22,No,0
+6948-552,Female,0,No,No,4,No,No phone service,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Electronic check,72.68,310.43,Yes,1
+6947-553,Female,1,No,No,52,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Credit card (automatic),67.39,3464.34,No,0
+6946-554,Female,0,Yes,Yes,14,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),84.94,1192.75,No,0
+6945-555,Male,0,No,No,19,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,81.04,2079.43,No,0
+6944-556,Male,0,No,Yes,26,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),40.25,1108.92,No,0
+6943-557,Male,0,Yes,No,27,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,54.84,1609.77,No,0
+6942-558,Female,0,Yes,Yes,64,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,One year,No,Credit card (automatic),66.18,4323.41,No,0
+6941-559,Female,1,No,No,72,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),81.05,5783.22,Yes,1
+6940-560,Female,0,No,No,30,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Electronic check,72.22,2425.42,No,0
+6939-561,Male,0,No,No,8,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),60.35,424.59,Yes,1
+6938-562,Male,0,Yes,Yes,50,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),58.92,2946.0,No,0
+6937-563,Male,0,Yes,No,1,Yes,No,Fiber optic,No,No,Yes,No,No,No,Two year,Yes,Mailed check,65.04,0.0,No,0
+6936-564,Male,0,Yes,No,6,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),50.0,307.25,Yes,1
+6935-565,Female,0,Yes,No,54,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),25.0,1422.86,Yes,1
+6934-566,Male,0,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.0,0.0,Yes,1
+6933-567,Male,0,Yes,No,5,Yes,No,DSL,No,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),58.47,399.49,No,0
+6932-568,Female,0,No,No,3,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Credit card (automatic),89.73,30.35,No,0
+6931-569,Male,0,No,No,47,No,No phone service,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,46.46,2119.61,No,0
+6930-570,Female,0,Yes,No,16,No,No phone service,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,61.04,690.29,Yes,1
+6929-571,Female,0,No,No,26,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,68.94,2357.35,No,0
+6928-572,Male,0,Yes,No,6,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),61.4,37.64,No,0
+6927-573,Female,1,Yes,No,34,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),60.18,2048.13,No,0
+6926-574,Female,0,Yes,No,34,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,56.66,2154.93,No,0
+6925-575,Female,0,No,No,8,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),71.62,780.22,No,0
+6924-576,Male,0,No,Yes,12,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),55.94,841.61,Yes,1
+6923-577,Female,0,No,No,5,No,No phone service,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),50.06,186.85,Yes,1
+6922-578,Male,0,Yes,No,72,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,18.0,1566.22,No,0
+6921-579,Male,0,No,No,24,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,52.44,1441.24,No,0
+6920-580,Male,0,Yes,No,65,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),78.93,5172.9,No,0
+6919-581,Female,0,No,No,8,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,33.91,319.41,Yes,1
+6918-582,Male,0,No,No,36,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),50.53,1758.35,Yes,1
+6917-583,Male,0,Yes,No,34,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),64.27,2003.4,No,0
+6916-584,Female,1,No,No,28,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Mailed check,76.25,2382.43,Yes,1
+6915-585,Male,0,No,No,72,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),64.22,4886.04,Yes,1
+6914-586,Male,0,Yes,No,12,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,72.86,697.54,No,0
+6913-587,Male,0,No,No,3,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,71.61,184.06,Yes,1
+6912-588,Male,0,Yes,Yes,26,No,No phone service,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Electronic check,66.64,1732.64,Yes,1
+6911-589,Male,0,No,Yes,31,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,51.84,1600.43,Yes,1
+6910-590,Male,0,No,No,20,Yes,No,DSL,No,No,No,No,No,Yes,One year,No,Mailed check,88.53,1783.49,Yes,1
+6909-591,Female,1,No,Yes,5,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Credit card (automatic),82.14,600.07,No,0
+6908-592,Male,0,No,No,16,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Bank transfer (automatic),107.21,1565.91,No,0
+6907-593,Male,0,No,No,8,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.0,0.0,Yes,1
+6906-594,Female,0,Yes,No,13,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),53.73,945.76,No,0
+6905-595,Male,0,No,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.0,339.47,No,0
+6904-596,Female,0,Yes,Yes,32,Yes,Yes,DSL,No,No,No,No,No,No,Two year,Yes,Electronic check,42.86,1118.8,No,0
+6903-597,Male,0,No,No,6,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),83.53,404.15,No,0
+6902-598,Male,0,Yes,No,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.0,149.99,No,0
+6901-599,Male,1,Yes,No,7,Yes,No,DSL,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),83.79,897.52,No,0
+6900-600,Male,0,No,Yes,5,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,51.35,256.75,Yes,1
+6899-601,Male,0,Yes,No,36,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),39.2,1640.63,No,0
+6898-602,Male,0,No,Yes,57,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),50.0,3862.24,Yes,1
+6897-603,Male,0,Yes,Yes,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),36.25,398.73,No,0
+6896-604,Male,0,Yes,Yes,33,Yes,No,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Electronic check,68.85,2134.31,No,0
+6895-605,Male,0,No,Yes,54,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),76.76,4105.4,Yes,1
+6894-606,Male,0,Yes,No,44,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),48.76,1947.25,No,0
+6893-607,Male,0,Yes,Yes,4,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,One year,No,Credit card (automatic),68.0,229.9,Yes,1
+6892-608,Female,0,No,No,72,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,50.21,3752.23,Yes,1
+6891-609,Female,0,Yes,No,11,Yes,Yes,DSL,No,No,No,Yes,No,No,One year,Yes,Electronic check,41.28,481.0,No,0
+6890-610,Male,1,No,No,9,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,41.68,637.42,Yes,1
+6889-611,Female,0,Yes,Yes,1,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Electronic check,70.42,0.0,Yes,1
+6888-612,Female,0,Yes,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,18.0,370.05,No,0
+6887-613,Male,0,No,No,2,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,79.26,0.0,Yes,1
+6886-614,Female,0,Yes,No,6,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),49.86,317.97,Yes,1
+6885-615,Female,0,Yes,Yes,9,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Electronic check,58.41,525.69,Yes,1
+6884-616,Male,1,Yes,No,39,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,66.1,2534.86,Yes,1
+6883-617,Male,0,Yes,No,50,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,92.28,4724.14,Yes,1
+6882-618,Female,0,No,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,36.76,102.17,No,0
+6881-619,Female,0,Yes,Yes,46,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Unknown,Yes,Credit card (automatic),77.53,3233.54,No,0
+6880-620,Male,0,No,No,46,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),36.3,1781.34,No,0
+6879-621,Male,0,No,Yes,34,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),44.25,1853.39,No,0
+6878-622,Male,0,Yes,Yes,3,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check,47.17,0.0,Yes,1
+6877-623,Male,1,No,No,28,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Credit card (automatic),56.33,1821.75,No,0
+6876-624,Female,0,Yes,Yes,69,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,88.37,6106.19,Yes,1
+6875-625,Male,0,No,Yes,27,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),64.25,1467.55,No,0
+6874-626,Male,0,Yes,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,32.68,67.83,Yes,1
+6873-627,Female,0,No,No,16,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),78.04,1248.64,No,0
+6872-628,Male,0,No,No,24,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.0,351.11,No,0
+6871-629,Male,0,Yes,No,17,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,61.2,777.74,Yes,1
+6870-630,Female,0,No,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Two year,Yes,Electronic check,89.41,0.0,Yes,1
+6869-631,Female,0,No,Yes,8,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),58.37,297.6,No,0
+6868-632,Female,0,Yes,No,38,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,56.87,2199.94,No,0
+6867-633,Female,0,Yes,No,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,18.0,844.72,No,0
+6866-634,Male,1,No,Yes,3,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Mailed check,65.29,95.62,No,0
+6865-635,Male,0,No,No,72,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,54.31,3950.52,Yes,1
+6864-636,Female,0,No,No,9,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),43.26,597.32,No,0
+6863-637,Male,0,No,Yes,26,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,55.59,1524.25,Yes,1
+6862-638,Male,1,No,Yes,33,Yes,Yes,DSL,No,No,No,No,No,No,One year,No,Electronic check,59.29,1932.44,No,0
+6861-639,Male,1,No,Yes,40,Yes,Yes,DSL,No,Yes,Yes,No,No,No,One year,No,Credit card (automatic),42.33,1878.77,Yes,1
+6860-640,Male,0,Yes,Yes,69,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),57.84,3799.0,Yes,1
+6859-641,Male,1,Yes,No,9,Yes,No,DSL,No,No,No,No,No,No,Two year,Yes,Electronic check,40.91,323.24,No,0
+6858-642,Male,0,No,No,46,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Credit card (automatic),68.83,3126.03,Yes,1
+6857-643,Male,0,No,No,3,Yes,No,DSL,Yes,Yes,No,No,No,No,One year,Yes,Mailed check,69.16,0.0,Yes,1
+6856-644,Male,0,Yes,No,29,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Mailed check,77.6,2166.37,No,0
+6855-645,Female,0,Yes,Yes,32,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),59.11,1891.52,Yes,1
+6854-646,Female,0,No,No,27,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Credit card (automatic),102.25,3143.31,No,0
+6853-647,Female,0,No,No,6,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Mailed check,39.93,52.09,No,0
+6852-648,Female,0,Yes,No,49,Yes,No,DSL,No,No,No,Yes,No,No,Two year,Yes,Electronic check,71.25,3808.63,Yes,1
+6851-649,Male,0,Yes,No,4,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,59.17,244.32,Yes,1
+6850-650,Male,0,Yes,No,1,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,41.94,154.91,No,0
+6849-651,Female,0,Yes,No,30,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,43.83,1314.9,Yes,1
+6848-652,Female,0,Yes,No,15,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,54.21,854.79,No,0
+6847-653,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Credit card (automatic),78.7,3671.58,No,0
+6846-654,Male,0,No,Yes,11,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),80.05,1013.44,Yes,1
+6845-655,Male,1,Yes,Yes,4,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Mailed check,55.84,378.32,Yes,1
+6844-656,Male,0,No,No,43,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),55.16,2298.0,No,0
+6843-657,Male,0,No,No,17,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Electronic check,56.25,972.69,No,0
+6842-658,Female,0,Yes,No,5,No,No phone service,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,68.33,22.81,No,0
+6841-659,Female,0,No,No,30,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Unknown,Yes,Electronic check,66.85,2110.07,No,0
+6840-660,Male,0,Yes,No,17,Yes,No,DSL,No,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),40.75,909.18,No,0
+6839-661,Female,0,No,No,22,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,74.04,1952.17,No,0
+6838-662,Female,1,Yes,Yes,14,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),103.94,1516.17,Yes,1
+6837-663,Male,0,No,Yes,42,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),62.43,2468.73,No,0
+6836-664,Male,1,No,No,42,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,48.5,1697.47,Yes,1
+6835-665,Male,1,Yes,No,29,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,63.39,2046.79,No,0
+6834-666,Male,0,Yes,No,2,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),61.62,0.0,Yes,1
+6833-667,Male,1,No,Yes,43,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic),80.03,3373.36,Yes,1
+6832-668,Male,0,No,Yes,26,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.0,423.14,No,0
+6831-669,Male,0,Yes,No,28,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,82.48,2295.6,No,0
+6830-670,Male,0,No,Yes,10,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),75.17,758.88,Yes,1
+6829-671,Female,1,Yes,Yes,50,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check,60.7,3062.61,No,0
+6828-672,Male,1,No,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.0,74.93,No,0
+6827-673,Female,0,Yes,Yes,2,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),62.29,127.52,Yes,1
+6826-674,Male,0,No,No,12,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),90.59,641.18,Yes,1
+6825-675,Female,0,Yes,Yes,52,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Mailed check,50.97,2796.82,No,0
+6824-676,Male,0,Yes,Yes,1,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),59.98,0.0,No,0
+6823-677,Male,0,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.0,864.59,No,0
+6822-678,Female,0,Yes,No,27,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,54.76,1315.81,No,0
+6821-679,Female,0,No,No,23,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,50.93,1057.45,No,0
+6820-680,Female,0,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.0,364.14,No,0
+6819-681,Male,1,No,Yes,6,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),64.0,423.34,No,0
+6818-682,Male,0,Yes,No,68,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,68.51,4727.35,Yes,1
+6817-683,Female,0,Yes,Yes,8,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),60.58,720.87,Yes,1
+6816-684,Female,0,Yes,No,35,Yes,No,DSL,Yes,No,No,No,No,No,Two year,No,Electronic check,65.3,2266.33,No,0
+6815-685,Female,1,Yes,No,11,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,83.79,1072.54,Yes,1
+6814-686,Female,1,Yes,No,3,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,No,Electronic check,68.82,343.24,No,0
+6813-687,Male,0,Yes,No,1,No,No phone service,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),58.46,0.0,No,0
+6812-688,Female,0,No,Yes,18,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Mailed check,22.58,701.11,No,0
+6811-689,Male,0,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Mailed check,63.68,4301.15,No,0
+6810-690,Male,0,No,No,11,Yes,No,DSL,No,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),70.07,954.27,No,0
+6809-691,Male,0,No,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,18.0,0.0,Yes,1
+6808-692,Female,0,Yes,No,10,Yes,No,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),43.94,559.66,No,0
+6807-693,Male,0,Yes,Yes,17,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Electronic check,104.17,2143.19,No,0
+6806-694,Male,0,No,No,13,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),47.29,572.12,Yes,1
+6805-695,Female,0,No,Yes,50,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),77.01,3799.41,Yes,1
+6804-696,Male,0,No,No,16,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),87.08,1515.43,No,0
+6803-697,Female,0,Yes,No,17,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,36.61,556.51,Yes,1
+6802-698,Male,1,No,No,3,No,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),43.19,493.22,Yes,1
+6801-699,Male,0,No,Yes,72,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,47.95,3490.88,No,0
+6800-700,Female,1,No,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.0,43.97,No,0
+6799-701,Male,0,No,No,1,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,62.65,0.0,No,0
+6798-702,Male,0,Yes,No,26,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,31.75,638.9,No,0
+6797-703,Male,0,Yes,No,21,Yes,Yes,DSL,Yes,No,No,Yes,No,No,One year,Yes,Bank transfer (automatic),60.79,1151.05,No,0
+6796-704,Male,0,No,No,12,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),63.15,687.72,No,0
+6795-705,Female,0,No,No,13,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,79.03,929.84,No,0
+6794-706,Male,0,Yes,No,36,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),58.18,1962.68,Yes,1
+6793-707,Female,0,Yes,Yes,5,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),56.95,284.75,No,0
+6792-708,Male,0,Yes,Yes,41,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),29.8,1015.79,No,0
+6791-709,Female,0,Yes,No,25,No,No phone service,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,65.6,1669.24,Yes,1
+6790-710,Female,0,No,Yes,13,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),68.52,890.76,Yes,1
+6789-711,Female,0,No,No,14,No,No phone service,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,45.82,767.55,No,0
+6788-712,Male,0,Yes,No,7,Yes,No,DSL,No,Yes,No,No,No,No,One year,Yes,Mailed check,87.15,598.34,No,0
+6787-713,Male,0,Yes,No,33,No,No phone service,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Credit card (automatic),66.15,2134.85,Yes,1
+6786-714,Male,0,Yes,No,17,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),57.2,1062.79,No,0
+6785-715,Female,1,Yes,No,9,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.0,215.3,Yes,1
+6784-716,Female,0,No,No,21,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Electronic check,59.31,1193.68,No,0
+6783-717,Female,0,No,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,18.0,983.62,Yes,1
+6782-718,Male,1,No,No,13,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,80.41,951.69,No,0
+6781-719,Female,0,Yes,Yes,60,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,30.87,1622.68,No,0
+6780-720,Female,0,No,No,10,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,One year,Yes,Electronic check,90.39,770.46,Yes,1
+6779-721,Male,0,No,No,1,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.0,24.64,No,0
+6778-722,Male,0,No,No,5,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),57.41,358.79,Yes,1
+6777-723,Female,0,Yes,Yes,13,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),78.46,1376.03,No,0
+6776-724,Female,0,Yes,No,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),26.63,25.69,No,0
+6775-725,Female,0,Yes,No,1,Yes,Yes,DSL,No,No,Yes,No,No,No,Unknown,Yes,Credit card (automatic),42.02,196.95,Yes,1
+6774-726,Male,0,Yes,Yes,59,Yes,Yes,DSL,No,No,Yes,Yes,No,No,One year,Yes,Electronic check,19.12,1189.29,No,0
+6773-727,Female,1,Yes,Yes,44,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,75.2,3568.19,Yes,1
+6772-728,Male,0,Yes,Yes,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.0,691.25,No,0
+6771-729,Male,0,No,No,4,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,61.5,44.3,Yes,1
+6770-730,Male,0,No,Yes,3,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),81.46,0.0,Yes,1
+6769-731,Female,0,Yes,No,1,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,54.33,116.58,Yes,1
+6768-732,Female,0,Yes,No,30,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,35.21,1056.3,No,0
+6767-733,Female,0,No,No,63,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Bank transfer (automatic),41.03,2388.71,Yes,1
+6766-734,Male,0,No,Yes,13,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),38.07,241.34,Yes,1
+6765-735,Female,1,No,No,3,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),105.9,349.88,Yes,1
+6764-736,Male,0,No,No,17,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,30.84,825.85,No,0
+6763-737,Female,0,No,No,10,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Two year,No,Mailed check,57.83,496.56,Yes,1
+6762-738,Male,0,No,No,11,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),67.28,858.08,No,0
+6761-739,Male,0,Yes,No,23,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,51.29,1159.2,No,0
+6760-740,Male,0,Yes,No,30,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Mailed check,87.51,2367.36,Yes,1
+6759-741,Male,0,Yes,No,2,Yes,Yes,DSL,No,Yes,No,No,No,Yes,One year,No,Credit card (automatic),47.64,242.24,No,0
+6758-742,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,Yes,No,No,No,Two year,No,Bank transfer (automatic),78.65,0.0,Yes,1
+6757-743,Female,0,Yes,Yes,72,No,No phone service,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),49.77,3588.02,No,0
+6756-744,Male,0,No,Yes,6,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,99.1,526.31,Yes,1
+6755-745,Female,0,No,Yes,1,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,81.13,259.75,Yes,1
+6754-746,Male,0,No,No,5,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),73.68,156.79,Yes,1
+6753-747,Female,0,Yes,No,1,No,No phone service,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Electronic check,61.23,139.41,No,0
+6752-748,Female,0,No,No,11,No,No phone service,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),70.87,611.63,Yes,1
+6751-749,Female,0,No,No,38,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,65.31,2379.61,Yes,1
+6750-750,Male,0,Yes,No,10,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),56.65,0.0,Yes,1
+6749-751,Female,0,No,No,14,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),94.53,1741.78,No,0
+6748-752,Female,0,Yes,No,27,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,39.36,1172.79,No,0
+6747-753,Male,0,Yes,No,17,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,73.05,1088.36,Yes,1
+6746-754,Male,1,No,Yes,47,No,No phone service,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),61.57,2668.86,No,0
+6745-755,Female,0,Yes,Yes,48,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),77.8,3635.27,No,0
+6744-756,Female,1,Yes,Yes,1,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,48.24,191.61,No,0
+6743-757,Female,0,No,No,36,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),51.29,1468.17,No,0
+6742-758,Female,0,No,No,14,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,18.0,223.68,No,0
+6741-759,Female,0,Yes,No,72,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,76.88,5889.72,No,0
+6740-760,Male,0,Yes,Yes,15,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,88.23,1096.6,Yes,1
+6739-761,Male,1,Yes,No,72,No,No phone service,DSL,No,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic),83.51,6029.04,No,0
+6738-762,Male,0,No,No,33,No,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,31.18,1469.49,Yes,1
+6737-763,Female,0,Yes,Yes,6,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,56.97,468.24,No,0
+6736-764,Male,0,Yes,No,18,Yes,No,Fiber optic,Yes,No,No,No,No,No,Two year,Yes,Credit card (automatic),92.38,1688.01,No,0
+6735-765,Female,0,No,Yes,72,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,41.84,3114.13,Yes,1
+6734-766,Female,0,No,No,46,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,30.9,1341.37,No,0
+6733-767,Female,0,Yes,No,2,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Two year,No,Electronic check,47.68,355.28,Yes,1
+6732-768,Male,0,No,Yes,29,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),57.88,1598.65,No,0
+6731-769,Female,0,No,Yes,10,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),93.88,547.0,Yes,1
+6730-770,Male,0,Yes,No,1,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Two year,Yes,Credit card (automatic),67.22,0.0,No,0
+6729-771,Female,0,Yes,No,12,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Unknown,Yes,Credit card (automatic),60.88,537.17,No,0
+6728-772,Male,1,No,No,6,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),59.67,301.79,Yes,1
+6727-773,Male,1,Yes,No,41,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),62.04,2491.99,Yes,1
+6726-774,Female,0,No,No,9,Yes,Yes,DSL,No,No,Yes,No,No,No,Two year,No,Mailed check,61.62,794.05,No,0
+6725-775,Male,0,Yes,No,42,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,One year,No,Mailed check,52.33,2336.93,No,0
+6724-776,Male,0,Yes,No,1,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),25.67,78.33,No,0
+6723-777,Female,0,Yes,No,8,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),56.24,449.3,Yes,1
+6722-778,Female,0,Yes,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,41.3,36.05,Yes,1
+6721-779,Female,1,Yes,No,6,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Unknown,No,Electronic check,72.81,0.6,Yes,1
+6720-780,Female,0,Yes,No,1,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,65.16,87.79,Yes,1
+6719-781,Female,1,No,No,4,Yes,No,DSL,No,Yes,No,No,No,Yes,Two year,No,Mailed check,71.77,446.02,No,0
+6718-782,Male,0,No,Yes,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.0,320.33,No,0
+6717-783,Male,0,No,No,8,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,51.62,305.99,Yes,1
+6716-784,Male,0,No,No,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,22.07,357.7,Yes,1
+6715-785,Female,1,Yes,Yes,11,No,No phone service,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),63.38,680.51,Yes,1
+6714-786,Female,0,No,No,50,Yes,No,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Mailed check,56.51,3162.72,No,0
+6713-787,Male,0,Yes,No,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.0,1254.55,No,0
+6712-788,Male,0,No,Yes,16,No,No phone service,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),34.01,736.06,Yes,1
+6711-789,Female,0,No,No,9,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic),72.72,806.05,Yes,1
+6710-790,Male,0,No,Yes,2,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),50.07,0.0,Yes,1
+6709-791,Female,0,No,Yes,72,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,57.48,4271.46,No,0
+6708-792,Female,0,No,No,1,No,No phone service,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Credit card (automatic),90.61,165.88,Yes,1
+6707-793,Female,0,Yes,No,8,No,No phone service,Fiber optic,No,Yes,Yes,Yes,No,No,One year,No,Bank transfer (automatic),65.78,647.56,Yes,1
+6706-794,Male,0,Yes,Yes,8,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,52.43,517.94,Yes,1
+6705-795,Female,0,No,No,9,Yes,Yes,DSL,No,No,Yes,No,No,No,Two year,Yes,Electronic check,53.1,568.41,No,0
+6704-796,Female,0,Yes,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,612.17,Yes,1
+6703-797,Female,0,No,Yes,36,No,No phone service,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,63.92,2285.8,No,0
+6702-798,Female,0,No,Yes,3,No,No phone service,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,52.78,345.61,No,0
+6701-799,Female,0,Yes,No,24,Yes,No,DSL,No,No,Yes,Yes,No,No,One year,Yes,Credit card (automatic),80.65,1841.32,No,0
+6700-800,Female,1,No,Yes,3,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Mailed check,72.44,375.46,No,0
+6699-801,Male,0,No,No,1,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),52.7,240.57,Yes,1
+6698-802,Female,0,No,No,57,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),30.73,1824.73,No,0
+6697-803,Female,0,No,No,5,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),49.1,245.5,Yes,1
+6696-804,Male,0,No,Yes,41,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),55.51,2099.03,Yes,1
+6695-805,Female,0,No,No,18,Yes,No,DSL,No,No,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic),49.58,794.97,No,0
+6694-806,Female,0,No,No,1,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,81.5,123.97,Yes,1
+6693-807,Female,0,Yes,No,72,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Unknown,No,Credit card (automatic),41.49,3163.79,Yes,1
+6692-808,Male,0,Yes,Yes,6,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic),66.98,437.76,No,0
+6691-809,Male,0,No,Yes,47,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Two year,Yes,Electronic check,68.83,3492.12,No,0
+6690-810,Female,0,Yes,No,4,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),68.85,143.04,Yes,1
+6689-811,Female,0,No,No,46,No,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),63.27,2682.25,No,0
+6688-812,Male,0,No,Yes,1,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),37.91,99.54,Yes,1
+6687-813,Female,0,Yes,No,17,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,95.51,1608.31,No,0
+6686-814,Female,0,No,Yes,35,Yes,No,DSL,No,No,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),82.07,2980.89,No,0
+6685-815,Female,1,No,No,65,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,66.49,4316.49,Yes,1
+6684-816,Female,0,No,No,57,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,49.44,2750.05,No,0
+6683-817,Male,0,Yes,No,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,29.19,1181.65,No,0
+6682-818,Male,0,Yes,No,52,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,28.26,1475.4,No,0
+6681-819,Male,0,Yes,No,5,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),66.97,273.86,Yes,1
+6680-820,Female,0,No,No,8,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,36.25,249.37,No,0
+6679-821,Male,0,Yes,No,8,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,59.59,395.97,No,0
+6678-822,Male,0,No,No,11,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,78.27,1032.32,Yes,1
+6677-823,Male,0,Yes,No,11,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,80.89,928.56,No,0
+6676-824,Female,0,Yes,Yes,18,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,75.24,1805.66,No,0
+6675-825,Female,0,No,Yes,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,104.14,Yes,1
+6674-826,Male,0,No,No,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),34.91,867.31,No,0
+6673-827,Male,1,Yes,No,4,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,55.99,758.09,No,0
+6672-828,Female,0,Yes,No,8,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,63.03,586.93,Yes,1
+6671-829,Male,0,Yes,Yes,16,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Two year,Yes,Mailed check,52.29,1034.67,No,0
+6670-830,Male,1,No,No,38,No,No phone service,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),28.81,1213.22,Yes,1
+6669-831,Male,0,No,No,32,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,67.27,2277.13,Yes,1
+6668-832,Male,0,Yes,No,24,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),65.33,1674.97,Yes,1
+6667-833,Male,0,Yes,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),25.1,0.0,No,0
+6666-834,Male,0,Yes,No,19,Yes,No,DSL,No,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),77.81,1551.9,No,0
+6665-835,Male,0,No,No,2,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,66.06,0.0,Yes,1
+6664-836,Female,0,No,No,11,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),77.31,815.53,Yes,1
+6663-837,Male,0,Yes,Yes,12,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),81.89,982.68,Yes,1
+6662-838,Female,1,No,No,1,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,90.14,161.64,Yes,1
+6661-839,Female,0,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),22.17,222.03,No,0
+6660-840,Male,0,Yes,No,72,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),54.34,4008.51,Yes,1
+6659-841,Female,0,No,Yes,72,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),82.72,6013.22,Yes,1
+6658-842,Male,0,No,No,10,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,82.99,708.49,Yes,1
+6657-843,Female,0,No,No,1,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),65.16,12.96,No,0
+6656-844,Male,1,No,Yes,4,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),82.62,514.54,Yes,1
+6655-845,Male,0,Yes,No,11,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),88.43,1186.31,No,0
+6654-846,Male,0,No,No,70,Yes,Yes,Fiber optic,No,No,No,No,No,No,Unknown,No,Credit card (automatic),85.26,5738.56,No,0
+6653-847,Female,0,Yes,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),71.88,0.0,Yes,1
+6652-848,Female,1,No,No,34,Yes,No,DSL,No,No,No,Yes,Yes,No,One year,Yes,Electronic check,44.52,1368.4,No,0
+6651-849,Female,0,Yes,Yes,2,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,53.78,107.56,No,0
+6650-850,Male,0,No,No,72,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),61.88,4698.27,Yes,1
+6649-851,Female,0,Yes,Yes,11,No,No phone service,Fiber optic,No,No,Yes,No,No,No,One year,No,Electronic check,83.62,734.91,Yes,1
+6648-852,Male,1,Yes,No,35,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic),75.01,2686.78,No,0
+6647-853,Female,1,No,No,10,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),49.3,859.9,Yes,1
+6646-854,Male,1,Yes,No,23,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),78.33,1884.67,Yes,1
+6645-855,Male,0,No,Yes,5,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),82.9,698.81,Yes,1
+6644-856,Male,0,Yes,No,3,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),75.69,426.83,No,0
+6643-857,Male,0,Yes,No,66,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Electronic check,42.46,2620.14,No,0
+6642-858,Female,1,Yes,No,59,Yes,No,DSL,No,Yes,No,No,No,No,One year,Yes,Electronic check,52.28,3046.46,No,0
+6641-859,Male,0,Yes,No,52,Yes,No,DSL,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,69.22,3606.25,No,0
+6640-860,Female,0,No,No,23,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,34.25,808.69,Yes,1
+6639-861,Male,0,Yes,No,39,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,23.6,1103.76,Yes,1
+6638-862,Female,0,No,No,1,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,77.62,159.36,No,0
+6637-863,Male,0,No,Yes,9,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Mailed check,77.67,111.8,Yes,1
+6636-864,Male,1,Yes,Yes,9,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,Yes,Mailed check,64.1,314.34,No,0
+6635-865,Female,1,No,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.0,0.0,Yes,1
+6634-866,Male,0,No,No,10,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),66.06,695.7,No,0
+6633-867,Male,0,No,No,3,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,59.13,225.48,Yes,1
+6632-868,Female,0,Yes,No,21,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,31.24,712.58,Yes,1
+6631-869,Female,0,Yes,Yes,40,Yes,No,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,76.36,2862.78,No,0
+6630-870,Male,0,No,No,11,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),72.38,931.01,Yes,1
+6629-871,Male,0,No,Yes,3,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),49.06,290.43,No,0
+6628-872,Female,0,No,Yes,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Unknown,No,Electronic check,18.0,0.0,Yes,1
+6627-873,Male,1,Yes,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),18.0,0.0,No,0
+6626-874,Male,0,No,Yes,8,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Mailed check,78.9,631.17,No,0
+6625-875,Male,0,Yes,No,24,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,No,Bank transfer (automatic),73.93,2132.63,No,0
+6624-876,Female,0,No,Yes,22,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,67.09,1815.9,Yes,1
+6623-877,Female,0,Yes,No,28,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Mailed check,74.18,2189.64,No,0
+6622-878,Male,0,No,No,10,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,49.24,346.42,No,0
+6621-879,Male,0,Yes,Yes,41,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,46.05,2065.35,No,0
+6620-880,Male,0,Yes,No,5,Yes,No,DSL,No,No,Yes,No,No,No,Two year,Yes,Mailed check,42.25,120.76,No,0
+6619-881,Female,1,No,No,15,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),65.82,833.77,No,0
+6618-882,Male,0,Yes,No,38,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),71.01,2269.66,No,0
+6617-883,Male,0,Yes,Yes,4,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),26.45,126.28,No,0
+6616-884,Female,0,Yes,No,2,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,49.8,0.0,Yes,1
+6615-885,Male,0,No,No,51,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,56.84,2918.11,No,0
+6614-886,Female,0,No,No,10,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),80.29,343.03,Yes,1
+6613-887,Male,0,Yes,No,27,No,No phone service,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),91.17,2495.68,Yes,1
+6612-888,Male,0,No,No,1,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,57.15,0.0,No,0
+6611-889,Male,1,No,No,28,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,No,Electronic check,58.65,1859.74,Yes,1
+6610-890,Female,0,Yes,No,9,Yes,No,DSL,Yes,No,No,No,No,No,One year,Yes,Bank transfer (automatic),77.13,798.56,No,0
+6609-891,Female,0,No,No,1,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,48.3,0.0,Yes,1
+6608-892,Female,0,No,No,22,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,64.98,1542.07,Yes,1
+6607-893,Male,0,No,No,6,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Two year,Yes,Credit card (automatic),59.56,161.73,No,0
+6606-894,Female,0,Yes,No,11,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),52.61,593.15,No,0
+6605-895,Male,0,No,No,2,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),65.8,290.55,No,0
+6604-896,Male,0,No,Yes,3,No,No phone service,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,57.04,0.0,Yes,1
+6603-897,Female,0,Yes,No,8,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,70.19,472.07,Yes,1
+6602-898,Male,0,Yes,No,2,No,No phone service,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),55.41,106.29,Yes,1
+6601-899,Male,0,Yes,No,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.0,1004.74,No,0
+6600-900,Male,0,Yes,No,1,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,64.44,355.86,Yes,1
+6599-901,Male,0,No,No,15,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,51.54,548.28,No,0
+6598-902,Male,0,Yes,No,3,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,67.15,77.21,Yes,1
+6597-903,Female,0,Yes,Yes,8,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,67.77,159.01,Yes,1
+6596-904,Male,0,No,No,62,Yes,Yes,DSL,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic),67.37,4479.03,No,0
+6595-905,Female,0,Yes,No,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),28.79,65.89,No,0
+6594-906,Female,1,No,No,72,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,63.57,4489.57,No,0
+6593-907,Male,0,Yes,No,5,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,90.82,443.59,Yes,1
+6592-908,Male,0,Yes,No,32,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),38.21,1349.94,Yes,1
+6591-909,Male,0,Yes,No,18,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,62.9,1132.2,Yes,1
+6590-910,Female,0,Yes,Yes,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),46.45,2898.5,No,0
+6589-911,Male,1,Yes,Yes,19,No,No phone service,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),66.14,1347.45,No,0
+6588-912,Female,1,No,Yes,18,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,One year,No,Credit card (automatic),27.77,406.87,No,0
+6587-913,Male,0,No,No,5,Yes,Yes,DSL,Yes,No,No,No,Yes,No,One year,Yes,Electronic check,51.96,259.8,No,0
+6586-914,Female,0,Yes,No,4,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,57.02,149.54,Yes,1
+6585-915,Male,0,No,No,59,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,18.0,761.63,No,0
+6584-916,Male,1,No,No,9,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Mailed check,90.01,818.05,Yes,1
+6583-917,Female,0,No,No,11,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,44.29,643.93,Yes,1
+6582-918,Female,0,Yes,No,34,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),59.93,1914.89,No,0
+6581-919,Male,0,Yes,No,9,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),66.61,438.02,No,0
+6580-920,Female,0,Yes,No,72,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic),50.67,3951.77,No,0
+6579-921,Male,0,No,No,32,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,No,Electronic check,53.94,1440.86,No,0
+6578-922,Female,0,No,No,21,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),40.97,446.89,No,0
+6577-923,Female,0,Yes,Yes,51,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),71.29,3404.96,No,0
+6576-924,Male,0,Yes,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.0,0.0,Yes,1
+6575-925,Male,0,No,Yes,7,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),47.17,407.45,Yes,1
+6574-926,Male,0,No,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Unknown,Yes,Electronic check,18.0,197.86,No,0
+6573-927,Female,0,No,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,37.94,183.72,Yes,1
+6572-928,Female,0,No,No,32,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,91.96,3173.4,No,0
+6571-929,Male,0,Yes,Yes,60,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),72.77,4228.0,No,0
+6570-930,Male,0,No,No,13,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),77.39,1161.04,No,0
+6569-931,Female,0,No,Yes,10,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,74.35,1045.74,Yes,1
+6568-932,Female,0,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,No,Electronic check,51.76,3635.65,Yes,1
+6567-933,Female,0,No,Yes,14,No,No phone service,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,51.31,865.78,Yes,1
+6566-934,Male,0,No,No,16,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,44.74,667.51,No,0
+6565-935,Male,0,Yes,No,10,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Mailed check,27.62,460.99,No,0
+6564-936,Male,0,No,No,57,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Two year,Yes,Electronic check,85.86,4579.47,No,0
+6563-937,Female,0,No,Yes,20,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,59.56,862.15,Yes,1
+6562-938,Male,0,No,Yes,34,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),72.94,2401.68,No,0
+6561-939,Female,0,Yes,No,40,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,No,Mailed check,83.23,3151.26,Yes,1
+6560-940,Male,0,Yes,No,10,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),63.35,530.17,Yes,1
+6559-941,Female,0,No,No,13,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,79.19,985.61,Yes,1
+6558-942,Female,0,Yes,Yes,45,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.0,954.0,No,0
+6557-943,Female,0,No,No,10,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,82.87,747.15,Yes,1
+6556-944,Male,0,No,Yes,37,No,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,55.65,1894.16,No,0
+6555-945,Male,0,Yes,Yes,67,Yes,No,DSL,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,59.53,3918.14,No,0
+6554-946,Male,0,No,No,23,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),60.26,1232.24,Yes,1
+6553-947,Female,0,No,No,32,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),56.03,1606.24,Yes,1
+6552-948,Female,0,Yes,Yes,39,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,27.16,1059.24,No,0
+6551-949,Female,0,No,Yes,44,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,58.26,2577.45,No,0
+6550-950,Female,0,No,Yes,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),18.0,102.26,No,0
+6549-951,Female,0,No,No,1,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,33.42,226.68,Yes,1
+6548-952,Male,0,No,No,12,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),50.95,321.93,No,0
+6547-953,Female,0,Yes,Yes,26,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),72.94,1788.08,No,0
+6546-954,Male,1,No,Yes,14,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),18.0,614.58,No,0
+6545-955,Male,1,No,No,33,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,One year,No,Mailed check,64.92,1954.32,No,0
+6544-956,Female,0,No,No,10,Yes,No,Fiber optic,No,No,No,No,No,Yes,Two year,No,Electronic check,91.76,870.24,No,0
+6543-957,Male,0,No,No,24,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Electronic check,53.17,1032.86,Yes,1
+6542-958,Male,0,Yes,Yes,4,Yes,No,DSL,No,No,No,No,Yes,No,One year,Yes,Credit card (automatic),44.1,0.0,No,0
+6541-959,Female,0,No,Yes,33,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),43.47,1743.92,No,0
+6540-960,Male,0,Yes,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),44.27,831.09,No,0
+6539-961,Female,0,Yes,No,5,No,No phone service,DSL,No,No,No,No,Yes,No,Two year,No,Bank transfer (automatic),84.9,451.24,Yes,1
+6538-962,Male,0,Yes,Yes,8,Yes,No,DSL,No,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),66.27,190.92,Yes,1
+6537-963,Male,0,No,No,33,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),81.75,2769.52,No,0
+6536-964,Male,0,No,Yes,15,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),61.29,1150.9,Yes,1
+6535-965,Male,0,No,No,5,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),84.21,421.05,Yes,1
+6534-966,Female,0,No,No,72,No,No phone service,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,59.02,4382.78,No,0
+6533-967,Male,0,No,Yes,30,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,67.8,1808.0,No,0
+6532-968,Female,0,No,No,72,No,No phone service,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),68.42,4988.66,No,0
+6531-969,Male,0,No,No,13,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.0,367.52,No,0
+6530-970,Female,0,Yes,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,44.95,315.3,Yes,1
+6529-971,Female,0,Yes,No,54,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),78.1,3992.92,No,0
+6528-972,Female,0,No,Yes,17,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),76.77,1482.73,Yes,1
+6527-973,Male,0,No,No,29,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),23.83,866.28,No,0
+6526-974,Male,0,Yes,Yes,6,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,57.27,33.93,Yes,1
+6525-975,Male,1,Yes,No,14,No,No phone service,DSL,No,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic),46.25,806.5,No,0
+6524-976,Female,0,No,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,21.54,83.69,Yes,1
+6523-977,Male,0,Yes,No,5,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),60.6,459.21,Yes,1
+6522-978,Male,1,No,Yes,1,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,53.39,0.0,Yes,1
+6521-979,Female,1,No,No,1,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),88.02,217.06,Yes,1
+6520-980,Male,0,Yes,No,72,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),46.83,3540.31,No,0
+6519-981,Female,0,Yes,No,6,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,57.07,272.17,Yes,1
+6518-982,Male,0,No,Yes,26,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,74.44,1939.04,No,0
+6517-983,Male,0,No,Yes,43,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),46.18,1985.74,Yes,1
+6516-984,Female,0,No,No,19,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Electronic check,91.76,2073.81,No,0
+6515-985,Male,0,No,No,3,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,53.24,135.67,Yes,1
+6514-986,Female,0,Yes,Yes,31,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Electronic check,73.92,2107.25,Yes,1
+6513-987,Male,0,No,No,22,No,No phone service,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,73.69,1478.05,No,0
+6512-988,Male,0,No,No,31,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Credit card (automatic),69.19,2170.13,No,0
+6511-989,Female,0,No,No,35,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),50.55,1919.79,Yes,1
+6510-990,Female,0,Yes,Yes,72,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,No,Electronic check,83.06,5713.32,Yes,1
+6509-991,Female,0,No,Yes,20,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,One year,Yes,Mailed check,66.15,1692.59,No,0
+6508-992,Male,0,No,No,10,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,44.87,510.4,Yes,1
+6507-993,Female,0,Yes,Yes,25,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,65.61,1733.6,Yes,1
+6506-994,Male,0,Yes,No,1,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Two year,No,Mailed check,60.62,41.19,No,0
+6505-995,Male,0,No,No,54,Yes,No,DSL,No,No,Yes,Yes,No,No,One year,Yes,Electronic check,35.79,1936.56,No,0
+6504-996,Female,1,Yes,No,3,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check,42.19,96.92,No,0
+6503-997,Male,0,Yes,No,9,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),87.07,987.23,Yes,1
+6502-998,Female,0,Yes,No,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),24.64,984.06,No,0
+6501-999,Male,0,No,Yes,21,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,46.54,1130.65,No,0
