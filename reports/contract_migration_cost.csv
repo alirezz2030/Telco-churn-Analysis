@@ -1,0 +1,3 @@
+target_contract,target_customers,target_churn_rate_pct,avg_monthly_charge,avg_tenure_months,months_saved,value_per_customer,scenario_share_pct,scenario_customers,scenario_value,full_pool_value
+One year,1473,11.3,65.05,42.0,24.01,1561.7,20,775,1210315.55,6051577.75
+Two year,1695,2.8,60.77,56.7,38.7,2351.72,20,775,1822583.99,9112919.96

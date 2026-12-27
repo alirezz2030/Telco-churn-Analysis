@@ -1,20 +1,12 @@
 Data Cleaning Log
 ============================================================
 
-1. Loaded raw data: 1015 rows, 21 columns
-2. Initial missing values: 91 cells
-3. Initial duplicates: 15 exact duplicate rows, 15 duplicated customerIDs
-4. Normalized 18 values in 'Contract': 'month-to-month' -> 'Month-to-month' (18)
-5. Normalized 20 values in 'PaymentMethod': 'ELECTRONIC CHECK' -> 'Electronic check' (20)
-6. Parsed TotalCharges as numeric: stripped whitespace from 51 values, treated 30 empty fields as missing
-7. Repaired 3 negative tenure values using round(TotalCharges / MonthlyCharges) (not abs()): 7332-168 -5 -> 9; 7221-279 -5 -> 12; 6843-657 -5 -> 17
-8. Repaired 5 implausible MonthlyCharges values using billing consistency (not IQR capping): 7310-190 0.01 -> 99.26 (TotalCharges / tenure); 7275-225 0.01 -> 18.00 (median for InternetService='No'); 7057-443 0.01 -> 75.75 (TotalCharges / tenure); 6970-530 0.01 -> 55.67 (median for InternetService='DSL'); 6897-603 999.99 -> 36.25 (TotalCharges / tenure)
-9. Removed 15 exact duplicate rows and 0 additional rows with duplicated customerID (kept first occurrence)
-10. Filled 20 missing 'Contract' values with 'Unknown' (separate category, not mode-imputed)
-11. Filled 20 missing 'OnlineSecurity': 3 with 'No internet service' (InternetService='No'), 17 with 'No' (mode among internet subscribers)
-12. Filled 20 missing 'TechSupport': 4 with 'No internet service' (InternetService='No'), 16 with 'No' (mode among internet subscribers)
-13. Filled 30 missing 'TotalCharges' values as tenure * MonthlyCharges (range 58.89 to 3006.50)
-14. Created 'Churn_binary' column (Yes=1, No=0) for modeling
-15. Validation passed: no missing values, unique customerIDs, tenure >= 0, charges within plausible bounds, canonical categories
-16. Final cleaned dataset: 1000 rows, 22 columns
-17. Remaining missing values: 0
+1. Loaded raw data: 7043 rows, 21 columns
+2. Initial missing values: 0 cells
+3. Initial duplicates: 0 exact duplicate rows, 0 duplicated customerIDs
+4. Parsed TotalCharges as numeric: stripped whitespace from 11 values, treated 11 empty fields as missing
+5. Filled 11 missing 'TotalCharges' values as tenure * MonthlyCharges (range 0.00 to 0.00)
+6. Created 'Churn_binary' column (Yes=1, No=0) for modeling
+7. Validation passed: no missing values, unique customerIDs, tenure >= 0, charges within plausible bounds, canonical categories
+8. Final cleaned dataset: 7043 rows, 22 columns
+9. Remaining missing values: 0

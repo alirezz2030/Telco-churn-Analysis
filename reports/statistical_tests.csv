@@ -1,7 +1,7 @@
-Test,Comparison,Statistic,p_value,Effect size,Effect label
-Chi-square,"Contract type vs churn (n=980, Unknown excluded)",χ²(2) = 47.67,4.46164744874411e-11,Cramér's V = 0.221,Small
-Chi-square,Internet service vs churn (n=1000),χ²(2) = 37.36,7.707975628828325e-09,Cramér's V = 0.193,Small
-Welch t-test,MonthlyCharges: churned vs retained,t = 3.74,0.00019212521729574736,Cohen's d = 0.237,Small
-Mann-Whitney U,Tenure: churned vs retained,U = 96241,1.5403083489570736e-08,Rank-biserial = -0.209,Small
-Chi-square,Senior citizen vs churn,χ²(1) = 6.07,0.013720531162384407,Cramér's V = 0.078,Negligible
-Spearman correlation,Total services (0-6) vs churn,ρ = 0.069,0.0301445054046078,—,Negligible
+Test,Comparison,Statistic,p_value,q_value_bh,Effect size,Effect label,Significant raw (p<0.05),Significant BH (q<0.05)
+Chi-square,"Contract type vs churn (n=7,043)","χ²(2) = 1,184.60",5.863038300673391e-258,3.5178229804040346e-257,Cramér's V = 0.410,Moderate,True,True
+Chi-square,"Internet service vs churn (n=7,043)",χ²(2) = 732.31,9.571788222840544e-160,1.9143576445681091e-159,Cramér's V = 0.322,Moderate,True,True
+Welch t-test,MonthlyCharges: churned vs retained,t = 18.41,8.59244933154705e-73,1.2888673997320575e-72,Cohen's d = 0.446,Small,True,True
+Mann-Whitney U,Tenure: churned vs retained,"U = 2,515,538",2.419635517951866e-208,7.258906553855598e-208,Rank-biserial = -0.480,Small,True,True
+Chi-square,"Senior citizen vs churn (n=7,043)",χ²(1) = 159.43,1.510066805092378e-36,1.8120801661108533e-36,Cramér's V = 0.150,Small,True,True
+Spearman correlation,Total services (0-6) vs churn,ρ = -0.060,4.63695125711738e-07,4.63695125711738e-07,—,Negligible,True,True
