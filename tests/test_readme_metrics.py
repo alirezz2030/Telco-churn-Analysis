@@ -39,8 +39,12 @@ def test_metrics_file_exists_and_has_expected_structure():
     assert metrics["dataset"]["churned"] == 1869
     assert metrics["dataset"]["churn_rate_pct"] == 26.54
     assert len(metrics["tests"]) == 6
-    assert metrics["model"]["n_predictors"] == 22
-    assert len(metrics["model"]["coefficients"]) == 22
+    assert metrics["model"]["n_predictors"] == 21
+    assert len(metrics["model"]["coefficients"]) == 21
+    assert metrics["model"]["monthly_charges_excluded"] is True
+    assert metrics["model"]["vif_max_final"] == 2.79
+    assert metrics["model"]["vif_candidate"]["max"] == 862.66
+    assert len(metrics["model"]["vif_final"]) == 21
     assert len(metrics["cost"]["rows"]) == 2
 
 
@@ -48,7 +52,7 @@ def test_all_exported_artifacts_exist_on_disk():
     metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
     artifacts = metrics["artifacts"]
     for key in ("cleaned_csv", "cleaning_log", "statistical_tests_csv",
-                "odds_ratios_csv", "model_summary_txt", "cost_csv"):
+                "odds_ratios_csv", "model_summary_txt", "vif_csv", "cost_csv"):
         assert (ROOT / artifacts[key]).exists(), f"missing artifact {artifacts[key]}"
     assert artifacts["figures"] == [
         "01_overall_churn_rate.png",
@@ -176,18 +180,30 @@ def test_readme_numbers_match_exported_metrics():
     for feature in model["significant_bh"]:
         entry = coefs[feature]
         _require(f"{entry['odds_ratio']:.3f}", readme_norm, readme)
+        assert entry["significant_bh_0.05"] is True
     # Non-surviving coefficients highlighted in the README
-    for feature in ("InternetService_Fiber optic", "InternetService_No", "OnlineBackup_Yes"):
+    for feature in ("Dependents_Yes", "OnlineBackup_Yes"):
         entry = coefs[feature]
         _require(f"{entry['p_value']:.4f}", readme_norm, readme)
         _require(f"{entry['q_value_bh']:.4f}", readme_norm, readme)
-    # MonthlyCharges is quoted to three decimals in the README
-    _require(f"{coefs['MonthlyCharges']['p_value']:.3f}", readme_norm, readme)
-    _require(f"{coefs['MonthlyCharges']['q_value_bh']:.3f}", readme_norm, readme)
-    assert coefs["OnlineBackup_Yes"]["significant_bh_0.05"] is False
-    assert coefs["OnlineBackup_Yes"]["significant_raw_0.05"] is False
-    assert coefs["InternetService_Fiber optic"]["significant_bh_0.05"] is False
-    assert coefs["InternetService_No"]["significant_bh_0.05"] is False
+        assert entry["significant_bh_0.05"] is False
+        assert entry["significant_raw_0.05"] is False
+    assert "MonthlyCharges" not in coefs
+    assert coefs["InternetService_Fiber optic"]["significant_bh_0.05"] is True
+    assert coefs["InternetService_No"]["significant_bh_0.05"] is True
+
+    # VIF diagnostic: candidate top values and refitted maxima quoted in the README
+    vif_candidate = model["vif_candidate"]
+    for entry in vif_candidate["top"]:
+        _require(f"{entry['vif']:.2f}", readme_norm, readme)
+    _require(f"{vif_candidate['n_above_5']} of the {model['n_predictors'] + 1}", readme_norm, readme)
+    _require(f"{model['vif_max_final']:.2f}", readme_norm, readme)
+    for entry in model["vif_final"][:5]:
+        _require(f"{entry['vif']:.2f}", readme_norm, readme)
+    sens = model["sensitivity_drop_service_flags"]
+    _require(f"{sens['n_predictors']} predictors", readme_norm, readme)
+    _require(f"{sens['vif_max']:.2f}", readme_norm, readme)
+    _require(f"{sens['fiber_odds_ratio']:.3f}", readme_norm, readme)
 
     # Cost table
     cost = metrics["cost"]
@@ -250,6 +266,8 @@ def test_readme_has_no_stale_synthetic_claims():
         "23 predictors",  # old synthetic predictor count
         "41.9% (419",     # old synthetic overall churn
         "0.047",          # old synthetic OnlineBackup p-value
+        "0.7768",         # old collinear-model OnlineBackup p-value
+        "0.8797",         # old collinear-model OnlineBackup q-value
         "simulated dataset",
         "synthetic / simulated dataset",
     ]
@@ -260,6 +278,6 @@ def test_readme_has_no_stale_synthetic_claims():
     assert "IBM Telco Customer Churn" in readme
     assert "7,043" in readme
     assert "26.5%" in readme
-    assert "0.7768" in readme
-    assert "p = 0.7768 (q = 0.8797)" in readme
+    assert "0.1397" in readme
+    assert "p = 0.1397 (q = 0.1834)" in readme
     assert "does not replicate" in readme

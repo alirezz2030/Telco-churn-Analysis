@@ -6,6 +6,12 @@ validates itself: required inputs must exist, there must be no missing values,
 no constant columns, and TotalCharges must stay out because it is collinear
 with tenure x MonthlyCharges.
 
+MonthlyCharges is excluded from the final model by default: it is almost a
+deterministic function of internet type plus the add-on service flags (the
+candidate model that includes it has VIF > 800 for MonthlyCharges and > 140
+for Fiber optic). Pass ``include_monthly_charges=True`` only to reproduce that
+pre-drop candidate model for the VIF diagnostic.
+
 `Contract_Unknown` is included only when the cleaned data actually contains
 contracts with the "Unknown" category (the synthetic messy test file has 20;
 the real IBM file has none), so the model never carries an all-zero column.
@@ -18,6 +24,7 @@ from typing import Iterable
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm
+from statsmodels.stats.outliers_influence import variance_inflation_factor
 
 from src.analysis import (
     benjamini_hochberg,
@@ -27,7 +34,9 @@ from src.analysis import (
     stratified_holdout_mask,
 )
 
-# Raw columns the design-matrix builder needs.
+# Raw columns the design-matrix builder needs. MonthlyCharges is retained as a
+# required input for the candidate-model VIF diagnostic, but is not part of the
+# default (final) predictor set.
 NUMERIC_COLS = ["tenure", "MonthlyCharges", "SeniorCitizen"]
 YES_COLS = [
     "PhoneService",
@@ -59,10 +68,11 @@ REQUIRED_INPUT_COLS = [
     "Churn",
 ]
 
-# 22 predictors that exist for every dataset (plus Contract_Unknown if present).
+# 21 predictors in the final VIF-cleaned model (plus Contract_Unknown if present).
+# MonthlyCharges is deliberately absent; add it only via include_monthly_charges
+# for the pre-drop diagnostic.
 BASE_FEATURE_COLS = [
     "tenure",
-    "MonthlyCharges",
     "SeniorCitizen",
     "gender_Male",
     "Partner_Yes",
@@ -87,9 +97,16 @@ BASE_FEATURE_COLS = [
 OPTIONAL_FEATURE_COLS = ["Contract_Unknown"]
 
 
-def build_design_matrix(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series, list[str]]:
+def build_design_matrix(
+    df: pd.DataFrame, include_monthly_charges: bool = False
+) -> tuple[pd.DataFrame, pd.Series, list[str]]:
     """
     Build the auditable design matrix for the churn logistic regression.
+
+    MonthlyCharges is excluded by default because it is collinear with the
+    internet/service flags (VIF > 800 in the 22-predictor candidate model).
+    Set ``include_monthly_charges=True`` only to rebuild that candidate model
+    for the VIF diagnostic.
 
     Returns (X, y, feature_cols). Raises AssertionError if an expected input
     or predictor is missing, if the matrix contains missing values or constant
@@ -119,7 +136,8 @@ def build_design_matrix(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series, list
     model_df = pd.DataFrame(index=df.index)
 
     model_df["tenure"] = df["tenure"].astype(float)
-    model_df["MonthlyCharges"] = df["MonthlyCharges"].astype(float)
+    if include_monthly_charges:
+        model_df["MonthlyCharges"] = df["MonthlyCharges"].astype(float)
     model_df["SeniorCitizen"] = df["SeniorCitizen"].astype(float)
 
     for col in YES_COLS:
@@ -146,11 +164,17 @@ def build_design_matrix(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series, list
         # Keep Contract dummies together, right after the other Contract terms.
         insert_at = feature_cols.index("Contract_Two year") + 1
         feature_cols.insert(insert_at, "Contract_Unknown")
+    if include_monthly_charges:
+        # Preserve the pre-drop candidate-model column order for diagnostics.
+        feature_cols.insert(feature_cols.index("tenure") + 1, "MonthlyCharges")
 
     missing_cols = [c for c in feature_cols if c not in model_df.columns]
     assert not missing_cols, f"Missing model columns: {missing_cols}"
     assert "TotalCharges" not in feature_cols, (
         "TotalCharges should not be in the model (multicollinearity)"
+    )
+    assert (include_monthly_charges or "MonthlyCharges" not in feature_cols), (
+        "MonthlyCharges must be excluded from the default model"
     )
     assert set(feature_cols) == set(model_df.columns), (
         "Model matrix has columns not listed in feature_cols"
@@ -161,11 +185,35 @@ def build_design_matrix(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series, list
     constant_cols = [c for c in feature_cols if X[c].nunique() < 2]
     assert not constant_cols, f"Constant columns in model matrix: {constant_cols}"
 
-    expected = len(BASE_FEATURE_COLS) + int(has_unknown)
+    expected = len(BASE_FEATURE_COLS) + int(has_unknown) + int(include_monthly_charges)
     assert len(feature_cols) == expected, (
         f"Expected {expected} predictors, got {len(feature_cols)}"
     )
     return X, y, feature_cols
+
+
+def compute_vif(X: pd.DataFrame) -> pd.DataFrame:
+    """
+    Variance inflation factor for each predictor in X (intercept included).
+
+    Returns a DataFrame with columns ``feature`` and ``vif``, sorted from the
+    largest VIF to the smallest. VIF = 1 / (1 - R^2_j), where R^2_j comes from
+    regressing predictor j on all the other predictors plus an intercept.
+    """
+    assert not X.isna().any().any(), "Cannot compute VIF with missing values"
+    constant_cols = [c for c in X.columns if X[c].nunique() < 2]
+    assert not constant_cols, f"Constant columns in VIF matrix: {constant_cols}"
+    X_float = X.astype(float)
+    X_const = sm.add_constant(X_float, has_constant="add")
+    vifs = [
+        float(variance_inflation_factor(X_const.values, i + 1))
+        for i in range(X_float.shape[1])
+    ]
+    return (
+        pd.DataFrame({"feature": list(X_float.columns), "vif": vifs})
+        .sort_values(["vif", "feature"], ascending=[False, True])
+        .reset_index(drop=True)
+    )
 
 
 def fit_logit(X: pd.DataFrame, y: pd.Series, maxiter: int = 500):

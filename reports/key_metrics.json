@@ -293,15 +293,139 @@
     "service_count_spearman_p": 4.63695125711738e-07
   },
   "model": {
-    "n_predictors": 22,
+    "n_predictors": 21,
     "contract_unknown_included": false,
+    "monthly_charges_excluded": true,
+    "vif_max_final": 2.79,
+    "vif_candidate": {
+      "max": 862.66,
+      "top": [
+        {
+          "feature": "MonthlyCharges",
+          "vif": 862.66
+        },
+        {
+          "feature": "InternetService_Fiber optic",
+          "vif": 148.26
+        },
+        {
+          "feature": "InternetService_No",
+          "vif": 104.13
+        },
+        {
+          "feature": "PhoneService_Yes",
+          "vif": 34.86
+        },
+        {
+          "feature": "StreamingMovies_Yes",
+          "vif": 24.11
+        },
+        {
+          "feature": "StreamingTV_Yes",
+          "vif": 24.05
+        }
+      ],
+      "n_above_5": 11
+    },
+    "vif_final": [
+      {
+        "feature": "tenure",
+        "vif": 2.79
+      },
+      {
+        "feature": "InternetService_No",
+        "vif": 2.7
+      },
+      {
+        "feature": "Contract_Two year",
+        "vif": 2.61
+      },
+      {
+        "feature": "InternetService_Fiber optic",
+        "vif": 2.01
+      },
+      {
+        "feature": "PaymentMethod_Electronic check",
+        "vif": 1.97
+      },
+      {
+        "feature": "PaymentMethod_Mailed check",
+        "vif": 1.84
+      },
+      {
+        "feature": "StreamingMovies_Yes",
+        "vif": 1.63
+      },
+      {
+        "feature": "StreamingTV_Yes",
+        "vif": 1.63
+      },
+      {
+        "feature": "Contract_One year",
+        "vif": 1.62
+      },
+      {
+        "feature": "PaymentMethod_Credit card (automatic)",
+        "vif": 1.56
+      },
+      {
+        "feature": "TechSupport_Yes",
+        "vif": 1.48
+      },
+      {
+        "feature": "DeviceProtection_Yes",
+        "vif": 1.48
+      },
+      {
+        "feature": "Partner_Yes",
+        "vif": 1.46
+      },
+      {
+        "feature": "MultipleLines_Yes",
+        "vif": 1.42
+      },
+      {
+        "feature": "OnlineSecurity_Yes",
+        "vif": 1.42
+      },
+      {
+        "feature": "Dependents_Yes",
+        "vif": 1.38
+      },
+      {
+        "feature": "OnlineBackup_Yes",
+        "vif": 1.38
+      },
+      {
+        "feature": "PhoneService_Yes",
+        "vif": 1.35
+      },
+      {
+        "feature": "PaperlessBilling_Yes",
+        "vif": 1.21
+      },
+      {
+        "feature": "SeniorCitizen",
+        "vif": 1.15
+      },
+      {
+        "feature": "gender_Male",
+        "vif": 1.0
+      }
+    ],
+    "sensitivity_drop_service_flags": {
+      "n_predictors": 14,
+      "vif_max": 7.85,
+      "fiber_odds_ratio": 2.379,
+      "fiber_q_value_bh": 7.86390989572833e-11
+    },
     "pseudo_r2": 0.282,
-    "pseudo_r2_full": 0.2821035406055825,
-    "train_auc": 0.848,
+    "pseudo_r2_full": 0.28197473351247426,
+    "train_auc": 0.847,
     "test_auc": 0.839,
     "cv_folds": 5,
     "cv_mean_auc": 0.843,
-    "cv_sd_auc": 0.007,
+    "cv_sd_auc": 0.008,
     "cv_fold_aucs": [
       0.834,
       0.854,
@@ -313,21 +437,21 @@
     "n_test": 1409,
     "train_churn_rate_pct": 26.5,
     "test_churn_rate_pct": 26.5,
-    "accuracy_pct": 79.8,
+    "accuracy_pct": 79.6,
     "baseline_pct": 73.5,
-    "tp": 198,
-    "fp": 109,
-    "tn": 926,
-    "fn": 176,
-    "recall": 0.529,
-    "precision": 0.645,
+    "tp": 197,
+    "fp": 110,
+    "tn": 925,
+    "fn": 177,
+    "recall": 0.527,
+    "precision": 0.642,
     "top10": {
       "n_targeted": 141,
-      "captured": 112,
+      "captured": 111,
       "total_positives": 374,
-      "capture_pct": 29.947,
-      "precision_pct": 79.433,
-      "lift": 2.993
+      "capture_pct": 29.679,
+      "precision_pct": 78.723,
+      "lift": 2.966
     },
     "top20": {
       "n_targeted": 282,
@@ -337,224 +461,227 @@
       "precision_pct": 66.312,
       "lift": 2.498
     },
-    "significant_raw_count": 9,
-    "significant_bh_count": 7,
+    "significant_raw_count": 14,
+    "significant_bh_count": 14,
     "significant_raw": [
       "InternetService_Fiber optic",
-      "MultipleLines_Yes",
       "PaperlessBilling_Yes",
       "PaymentMethod_Electronic check",
+      "MultipleLines_Yes",
+      "StreamingMovies_Yes",
+      "StreamingTV_Yes",
       "SeniorCitizen",
       "tenure",
+      "TechSupport_Yes",
+      "OnlineSecurity_Yes",
+      "PhoneService_Yes",
       "Contract_One year",
-      "Contract_Two year",
-      "InternetService_No"
+      "InternetService_No",
+      "Contract_Two year"
     ],
     "significant_bh": [
-      "MultipleLines_Yes",
+      "InternetService_Fiber optic",
       "PaperlessBilling_Yes",
       "PaymentMethod_Electronic check",
+      "MultipleLines_Yes",
+      "StreamingMovies_Yes",
+      "StreamingTV_Yes",
       "SeniorCitizen",
       "tenure",
+      "TechSupport_Yes",
+      "OnlineSecurity_Yes",
+      "PhoneService_Yes",
       "Contract_One year",
+      "InternetService_No",
       "Contract_Two year"
     ],
     "coefficients": [
       {
         "feature": "tenure",
         "coefficient": -0.0342,
-        "odds_ratio": 0.9664,
-        "p_value": 2.7890159650062446e-47,
-        "q_value_bh": 6.135835123013738e-46,
-        "significant_raw_0.05": true,
-        "significant_bh_0.05": true
-      },
-      {
-        "feature": "Contract_Two year",
-        "coefficient": -1.3568,
-        "odds_ratio": 0.2575,
-        "p_value": 6.200403969068538e-15,
-        "q_value_bh": 6.820444365975391e-14,
-        "significant_raw_0.05": true,
-        "significant_bh_0.05": true
-      },
-      {
-        "feature": "Contract_One year",
-        "coefficient": -0.6663,
-        "odds_ratio": 0.5136,
-        "p_value": 4.1546061555428823e-10,
-        "q_value_bh": 3.0467111807314473e-09,
-        "significant_raw_0.05": true,
-        "significant_bh_0.05": true
-      },
-      {
-        "feature": "PaperlessBilling_Yes",
-        "coefficient": 0.3359,
-        "odds_ratio": 1.3992,
-        "p_value": 6.1160347494559825e-06,
-        "q_value_bh": 3.36381911220079e-05,
-        "significant_raw_0.05": true,
-        "significant_bh_0.05": true
-      },
-      {
-        "feature": "PaymentMethod_Electronic check",
-        "coefficient": 0.3143,
-        "odds_ratio": 1.3693,
-        "p_value": 0.0008897540910047506,
-        "q_value_bh": 0.003914918000420903,
-        "significant_raw_0.05": true,
-        "significant_bh_0.05": true
-      },
-      {
-        "feature": "MultipleLines_Yes",
-        "coefficient": 0.4628,
-        "odds_ratio": 1.5885,
-        "p_value": 0.00934448367185783,
-        "q_value_bh": 0.03332282803073983,
-        "significant_raw_0.05": true,
-        "significant_bh_0.05": true
-      },
-      {
-        "feature": "SeniorCitizen",
-        "coefficient": 0.217,
-        "odds_ratio": 1.2424,
-        "p_value": 0.010602718009780856,
-        "q_value_bh": 0.03332282803073983,
+        "odds_ratio": 0.966411,
+        "p_value": 2.9279315664761815e-47,
+        "q_value_bh": 6.148656289599981e-46,
         "significant_raw_0.05": true,
         "significant_bh_0.05": true
       },
       {
         "feature": "InternetService_Fiber optic",
-        "coefficient": 1.7201,
-        "odds_ratio": 5.5849,
-        "p_value": 0.0323416692158027,
-        "q_value_bh": 0.08893959034345741,
+        "coefficient": 0.9024,
+        "odds_ratio": 2.465453,
+        "p_value": 5.639131035450531e-23,
+        "q_value_bh": 5.921087587223057e-22,
         "significant_raw_0.05": true,
-        "significant_bh_0.05": false
+        "significant_bh_0.05": true
+      },
+      {
+        "feature": "Contract_Two year",
+        "coefficient": -1.3563,
+        "odds_ratio": 0.257623,
+        "p_value": 6.400383161772429e-15,
+        "q_value_bh": 4.480268213240701e-14,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
+      },
+      {
+        "feature": "Contract_One year",
+        "coefficient": -0.6676,
+        "odds_ratio": 0.512931,
+        "p_value": 3.828642374809704e-10,
+        "q_value_bh": 2.0100372467750947e-09,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
       },
       {
         "feature": "InternetService_No",
-        "coefficient": -1.6223,
-        "odds_ratio": 0.1974,
-        "p_value": 0.04568259168618121,
-        "q_value_bh": 0.11166855745510963,
+        "coefficient": -0.8027,
+        "odds_ratio": 0.448125,
+        "p_value": 5.415769232181762e-09,
+        "q_value_bh": 2.27462307751634e-08,
         "significant_raw_0.05": true,
-        "significant_bh_0.05": false
+        "significant_bh_0.05": true
       },
       {
-        "feature": "Dependents_Yes",
-        "coefficient": -0.1671,
-        "odds_ratio": 0.8461,
-        "p_value": 0.062460254355649114,
-        "q_value_bh": 0.12858929594734483,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
-      },
-      {
-        "feature": "StreamingMovies_Yes",
-        "coefficient": 0.6084,
-        "odds_ratio": 1.8375,
-        "p_value": 0.06429464797367242,
-        "q_value_bh": 0.12858929594734483,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
-      },
-      {
-        "feature": "StreamingTV_Yes",
-        "coefficient": 0.5938,
-        "odds_ratio": 1.8109,
-        "p_value": 0.07065378911011673,
-        "q_value_bh": 0.12953194670188067,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
+        "feature": "PaperlessBilling_Yes",
+        "coefficient": 0.3377,
+        "odds_ratio": 1.401661,
+        "p_value": 5.436954571158703e-06,
+        "q_value_bh": 1.902934099905546e-05,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
       },
       {
         "feature": "OnlineSecurity_Yes",
-        "coefficient": -0.1995,
-        "odds_ratio": 0.8191,
-        "p_value": 0.2669778348363454,
-        "q_value_bh": 0.45180864356919986,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
-      },
-      {
-        "feature": "MonthlyCharges",
-        "coefficient": -0.0327,
-        "odds_ratio": 0.9678,
-        "p_value": 0.3056990608806106,
-        "q_value_bh": 0.48038423852667383,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
+        "coefficient": -0.3621,
+        "odds_ratio": 0.6962,
+        "p_value": 1.8018008866566504e-05,
+        "q_value_bh": 5.405402659969951e-05,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
       },
       {
         "feature": "TechSupport_Yes",
-        "coefficient": -0.1688,
-        "odds_ratio": 0.8446,
-        "p_value": 0.3524827538864491,
-        "q_value_bh": 0.4938674932163721,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
+        "coefficient": -0.3332,
+        "odds_ratio": 0.716655,
+        "p_value": 9.428884594283941e-05,
+        "q_value_bh": 0.00024750822059995347,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
       },
       {
-        "feature": "DeviceProtection_Yes",
-        "coefficient": 0.1626,
-        "odds_ratio": 1.1765,
-        "p_value": 0.35917635870281606,
-        "q_value_bh": 0.4938674932163721,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
+        "feature": "PhoneService_Yes",
+        "coefficient": -0.4902,
+        "odds_ratio": 0.612487,
+        "p_value": 0.00010980043729342348,
+        "q_value_bh": 0.00025620102035132144,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
       },
       {
-        "feature": "PaymentMethod_Credit card (automatic)",
-        "coefficient": -0.0866,
-        "odds_ratio": 0.917,
-        "p_value": 0.4478156838181656,
-        "q_value_bh": 0.5795261790588025,
-        "significant_raw_0.05": false,
-        "significant_bh_0.05": false
+        "feature": "MultipleLines_Yes",
+        "coefficient": 0.2991,
+        "odds_ratio": 1.3487,
+        "p_value": 0.00013919543877704944,
+        "q_value_bh": 0.00029231042143180384,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
       },
       {
-        "feature": "gender_Male",
-        "coefficient": -0.0205,
-        "odds_ratio": 0.9797,
-        "p_value": 0.7518871791014442,
-        "q_value_bh": 0.8797399221760462,
+        "feature": "StreamingMovies_Yes",
+        "coefficient": 0.2816,
+        "odds_ratio": 1.325245,
+        "p_value": 0.00039134407902837115,
+        "q_value_bh": 0.0007471114235996176,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
+      },
+      {
+        "feature": "StreamingTV_Yes",
+        "coefficient": 0.2674,
+        "odds_ratio": 1.306583,
+        "p_value": 0.0007778059006086722,
+        "q_value_bh": 0.001361160326065176,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
+      },
+      {
+        "feature": "PaymentMethod_Electronic check",
+        "coefficient": 0.3142,
+        "odds_ratio": 1.369223,
+        "p_value": 0.0008913392052147808,
+        "q_value_bh": 0.0014398556391931074,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
+      },
+      {
+        "feature": "SeniorCitizen",
+        "coefficient": 0.2159,
+        "odds_ratio": 1.240955,
+        "p_value": 0.010999960575059016,
+        "q_value_bh": 0.016499940862588523,
+        "significant_raw_0.05": true,
+        "significant_bh_0.05": true
+      },
+      {
+        "feature": "Dependents_Yes",
+        "coefficient": -0.1673,
+        "odds_ratio": 0.845969,
+        "p_value": 0.06206800610643006,
+        "q_value_bh": 0.08689520854900208,
         "significant_raw_0.05": false,
         "significant_bh_0.05": false
       },
       {
         "feature": "OnlineBackup_Yes",
-        "coefficient": 0.05,
-        "odds_ratio": 1.0512,
-        "p_value": 0.7767603866203118,
-        "q_value_bh": 0.8797399221760462,
+        "coefficient": -0.1128,
+        "odds_ratio": 0.893343,
+        "p_value": 0.13972470471433288,
+        "q_value_bh": 0.1833886749375619,
         "significant_raw_0.05": false,
         "significant_bh_0.05": false
       },
       {
-        "feature": "PhoneService_Yes",
-        "coefficient": 0.1655,
-        "odds_ratio": 1.18,
-        "p_value": 0.7997635656145875,
-        "q_value_bh": 0.8797399221760462,
+        "feature": "PaymentMethod_Credit card (automatic)",
+        "coefficient": -0.0868,
+        "odds_ratio": 0.916821,
+        "p_value": 0.4464193487267274,
+        "q_value_bh": 0.5514591954859573,
+        "significant_raw_0.05": false,
+        "significant_bh_0.05": false
+      },
+      {
+        "feature": "gender_Male",
+        "coefficient": -0.0218,
+        "odds_ratio": 0.97839,
+        "p_value": 0.7362688161371895,
+        "q_value_bh": 0.8589802854933878,
         "significant_raw_0.05": false,
         "significant_bh_0.05": false
       },
       {
         "feature": "PaymentMethod_Mailed check",
         "coefficient": -0.0053,
-        "odds_ratio": 0.9947,
-        "p_value": 0.9628325356053914,
-        "q_value_bh": 0.9749597990273707,
+        "odds_ratio": 0.994727,
+        "p_value": 0.9629159397361177,
+        "q_value_bh": 0.9976002503875643,
         "significant_raw_0.05": false,
         "significant_bh_0.05": false
       },
       {
         "feature": "Partner_Yes",
-        "coefficient": -0.0024,
-        "odds_ratio": 0.9976,
-        "p_value": 0.9749597990273708,
-        "q_value_bh": 0.9749597990273707,
+        "coefficient": -0.001,
+        "odds_ratio": 0.999038,
+        "p_value": 0.9901171341914063,
+        "q_value_bh": 0.9976002503875643,
+        "significant_raw_0.05": false,
+        "significant_bh_0.05": false
+      },
+      {
+        "feature": "DeviceProtection_Yes",
+        "coefficient": -0.0002,
+        "odds_ratio": 0.999764,
+        "p_value": 0.9976002503875642,
+        "q_value_bh": 0.9976002503875643,
         "significant_raw_0.05": false,
         "significant_bh_0.05": false
       }
@@ -629,6 +756,7 @@
     "statistical_tests_csv": "reports/statistical_tests.csv",
     "odds_ratios_csv": "reports/logistic_regression_odds_ratios.csv",
     "model_summary_txt": "reports/logistic_regression_summary.txt",
+    "vif_csv": "reports/vif_multicollinearity.csv",
     "cost_csv": "reports/contract_migration_cost.csv",
     "figures": [
       "01_overall_churn_rate.png",

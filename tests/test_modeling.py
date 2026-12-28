@@ -10,6 +10,7 @@ from src.modeling import (
     BASE_FEATURE_COLS,
     build_design_matrix,
     coefficient_table,
+    compute_vif,
     cross_val_auc,
     evaluate_holdout,
     fit_logit,
@@ -34,12 +35,13 @@ def synthetic_clean():
     return clean
 
 
-def test_design_matrix_real_data_has_22_predictors_and_no_missing_or_constant_columns(real_clean):
+def test_design_matrix_real_data_has_21_predictors_and_no_missing_or_constant_columns(real_clean):
     X, y, cols = build_design_matrix(real_clean)
 
-    assert X.shape == (7043, 22)
-    assert len(cols) == 22
+    assert X.shape == (7043, 21)
+    assert len(cols) == 21
     assert cols == BASE_FEATURE_COLS
+    assert "MonthlyCharges" not in cols  # removed after VIF diagnostic
     assert "TotalCharges" not in cols
     assert "Contract_Unknown" not in cols  # real IBM data has no Unknown contracts
     assert not X.isna().any().any()
@@ -58,14 +60,37 @@ def test_design_matrix_real_data_has_22_predictors_and_no_missing_or_constant_co
 def test_design_matrix_synthetic_data_includes_unknown_contract_dummy(synthetic_clean):
     X, y, cols = build_design_matrix(synthetic_clean)
 
-    assert X.shape == (1000, 23)
-    assert len(cols) == 23
+    assert X.shape == (1000, 22)
+    assert len(cols) == 22
+    assert "MonthlyCharges" not in cols
     assert "Contract_Unknown" in cols
     assert cols.index("Contract_Unknown") == cols.index("Contract_Two year") + 1
     assert int(X["Contract_Unknown"].sum()) == 20
     assert int(y.sum()) == 419
     assert not X.isna().any().any()
     assert (X.nunique() > 1).all()
+
+
+def test_vif_diagnostic_flags_candidate_model_and_final_model_is_clean(real_clean):
+    X_candidate, _, candidate_cols = build_design_matrix(
+        real_clean, include_monthly_charges=True
+    )
+    assert X_candidate.shape == (7043, 22)
+    assert candidate_cols == [
+        "tenure",
+        "MonthlyCharges",
+        "SeniorCitizen",
+        *BASE_FEATURE_COLS[2:],
+    ]
+
+    candidate_vif = compute_vif(X_candidate).set_index("feature")["vif"]
+    assert candidate_vif["MonthlyCharges"] > 100
+    assert candidate_vif["InternetService_Fiber optic"] > 100
+
+    X_final, _, _ = build_design_matrix(real_clean)
+    final_vif = compute_vif(X_final)
+    assert final_vif["vif"].max() < 5
+    assert final_vif.set_index("feature").loc["InternetService_Fiber optic", "vif"] < 5
 
 
 def test_design_matrix_fails_loudly_on_missing_input_column(real_clean):
@@ -104,7 +129,8 @@ def test_fitted_model_and_coefficient_table_are_consistent(real_clean):
     assert len(table) == len(cols) + 1
     assert table["feature"].iloc[0] == "const"
     predictors = table[table["feature"] != "const"]
-    assert len(predictors) == 22
+    assert len(predictors) == 21
+    assert "MonthlyCharges" not in set(predictors["feature"])
     assert not predictors["q_value_bh"].isna().any()
     assert np.isnan(table.loc[table["feature"] == "const", "q_value_bh"]).all()
     # BH q-values can never be smaller than raw p-values
@@ -112,8 +138,14 @@ def test_fitted_model_and_coefficient_table_are_consistent(real_clean):
     # Odds ratios are exp(coefficients)
     np.testing.assert_allclose(predictors["odds_ratio"], np.exp(predictors["coefficient"]))
     # Contract and tenure are the dominant real-data signals
-    assert predictors.set_index("feature").loc["tenure", "odds_ratio"] < 1
-    assert predictors.set_index("feature").loc["Contract_Two year", "odds_ratio"] < 1
+    indexed = predictors.set_index("feature")
+    assert indexed.loc["tenure", "odds_ratio"] < 1
+    assert indexed.loc["Contract_Two year", "odds_ratio"] < 1
+    # Once the collinear MonthlyCharges term is dropped, fiber is a clear signal
+    assert indexed.loc["InternetService_Fiber optic", "odds_ratio"] > 2
+    assert indexed.loc["InternetService_Fiber optic", "p_value"] < 1e-10
+    assert indexed.loc["InternetService_Fiber optic", "q_value_bh"] < 1e-10
+    assert indexed.loc["InternetService_Fiber optic", "significant_bh_0.05"]
 
 
 def test_holdout_and_cross_validated_auc_on_real_data(real_clean):
